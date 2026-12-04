@@ -1,4 +1,4 @@
-# Other (1914)
+# Other (1915)
 
 [← back to index](../README.md)
 
@@ -43,6 +43,7 @@
 | [NVIDIA](https://go.vansh.nyc/1Pq) | Software Engineering Intern, AI Inference Systems | Toronto, Canada |  | 2026-12-02 | 2 | vanshb03-2026, vanshb03-2027 |
 | [TMEIC Corporation Americas](https://go.vansh.nyc/1Pr) | Applications, AI and Machine Learning Intern | Roanoke, VA |  | 2026-12-02 | 2 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems, Inc.](https://go.vansh.nyc/1Pl) | Cybersecurity Defense and Resilience Intern | Scottsdale, AZ |  | 2026-12-02 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Relex Solutions](https://go.vansh.nyc/1Sc) | Technical Analyst Intern | Atlanta, GA |  | 2026-12-02 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Yazaki](https://go.vansh.nyc/1Rd) | Software Engineer Intern, EI Software | United States |  | 2026-12-02 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Towne Family of Companies](https://go.vansh.nyc/1Rc) | Information Security Intern | Suffolk, VA |  | 2026-12-02 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Eli Lilly and Company](https://go.vansh.nyc/1Pf) | Technology Intern | Indianapolis, IN, Boston, MA, Kenosha, WI |  | 2026-12-02 | 2 | vanshb03-2026, vanshb03-2027 |

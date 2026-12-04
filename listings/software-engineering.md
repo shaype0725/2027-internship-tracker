@@ -1,4 +1,4 @@
-# Software Engineering (1276)
+# Software Engineering (1273)
 
 [← back to index](../README.md)
 
@@ -122,7 +122,6 @@
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002) | SI and Annuities Intern | NYC | Summer 2027 | 2026-11-24 | 10 | simplify-2026 |
 | [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) | Simulation Engineer Intern | Cambridge, MA | Summer 2027 | 2026-11-24 | 10 | simplify-2026 |
 | [Alexion](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Intern---Business-Partner_R-264992) | Business Partner Intern - Business Partner | Boston, MA | Summer 2027 | 2026-11-24 | 10 | simplify-2026 |
-| [Moderna](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129) | mRNA Design Co-op - mRNA Design Engineering | Cambridge, MA | Winter 2027 | 2026-11-24 | 10 | simplify-2026 |
 | [General Dynamics Information Technology](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer 2027 | 2026-11-24 | 10 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Blizzard Entertainment](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) | Tech Art Intern | Irvine, CA | Summer 2027 | 2026-11-24 | 10 | simplify-2026 |
 | [QinetiQ](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) | Software Engineer Intern | Fort Belvoir, VA | N/A | 2026-11-24 | 10 | simplify-2026 |
@@ -268,7 +267,6 @@
 | [SRI International](https://careers-sri.icims.com/jobs/6541/job?mobile=true&needsRedirect=false) | Software Engineering/Full Stack Development Co-op | Princeton, NJ | N/A | 2026-11-16 | 18 | simplify-2026 |
 | [Keyrock](https://jobs.ashbyhq.com/keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd/application?embed=true) | Innovation Quant Developer Intern - DeFi/Corporate Development | London, UK, Brussels, Belgium | N/A | 2026-11-16 | 18 | simplify-2026 |
 | [SAS](https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false) | Optimization Intern | Cary, NC | Summer 2027 | 2026-11-16 | 18 | simplify-2026 |
-| [Instil Software Ltd](https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563/application?embed=true) | Software Engineer Placement Intern | Belfast, UK | Summer 2027 | 2026-11-16 | 18 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557073455) | Research Intern - Microsoft Research Software-Hardware Co-design | Redmond, WA | N/A | 2026-11-13 | 21 | simplify-2026 |
 | [FieldPulse](https://ats.rippling.com/fieldpulse/jobs/bfade8ef-2509-4042-b400-019fe3a84a7d) | AI Intern | Dallas, TX | N/A | 2026-11-13 | 21 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [ICONIQ Capital](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455) | AI Engineer Intern | NYC | N/A | 2026-11-13 | 21 | simplify-2026 |
@@ -408,7 +406,6 @@
 | [Aries Global](https://jobs.ashbyhq.com/ariesglobal/f5f204ad-8b51-4aee-a269-9a5d2ee7e3b8/application?embed=true) | Software Engineer Intern | London, UK | N/A | 2026-11-02 | 32 | simplify-2026 |
 | [Entrust](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397) | AI Developer Intern | Remote in Germany, Shakopee, MN | N/A | 2026-11-02 | 32 | simplify-2026 |
 | [TRG](https://secure7.saashr.com/ta/6203759.careers?ShowJob=638057422&lang=en-US) | Full Stack Application Developer Intern | Dallas, TX | N/A | 2026-11-01 | 33 | simplify-2026 |
-| [GIRO](https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317) | Front-End Web Development Intern | Montreal, QC, Canada | Winter 2027 | 2026-11-01 | 33 | simplify-2026 |
 | [Elucid](https://elucid.applytojob.com/apply/6VSEqF73l9/Software-Engineering-Intern-Spring-2027) | Software Engineer Intern | Boston, MA | Spring 2027 | 2026-10-30 | 35 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://amazon.jobs/en/jobs/10593872/software-development-engineer) | Software Development Engineer Intern | Cupertino, CA | N/A | 2026-10-30 | 35 | simplify-2026 |
 | [Amazon](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA, Seattle, WA, Austin, TX, Irvine, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA, San Diego, CA | Summer 2027, Fall 2027 | 2026-10-30 | 35 | simplify-2026 |

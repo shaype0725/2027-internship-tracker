@@ -1,5 +1,106 @@
 [
   {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Johnson & Johnson",
+    "id": "af7624cf-35ed-44fc-b5b9-2612e3321a9a",
+    "title": "AI/ML Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796391762,
+    "date_posted": 1796342400,
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002",
+    "locations": [
+      "Maidenhead, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/Johnson-Johnson",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1796385946,
+    "url": "https://go.vansh.nyc/1Sc",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Relex Solutions",
+    "title": "Technical Analyst Intern",
+    "source": "vanshb03",
+    "id": "0f087466-ae81-4864-b093-1cc537b30262",
+    "date_posted": 1796227667,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Toyota Research Institute",
+    "id": "d402dfd1-e483-4849-b8ae-27e0229863c7",
+    "title": "Future Product Innovation Research Intern - Human Computer Interaction",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796380921,
+    "date_posted": 1794441162,
+    "url": "https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7/apply",
+    "locations": [
+      "Los Altos, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Trane Technologies",
+    "id": "92409d26-9be3-4292-b9f3-7baede50ba4e",
+    "title": "Electronics Technician Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796379842,
+    "date_posted": 1796169727,
+    "url": "https://careers.tranetechnologies.com/global/en/job/JR-18168",
+    "locations": [
+      "La Crosse, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Trane-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Associate's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1796378757,
     "url": "https://go.vansh.nyc/1Sb",
     "locations": [
@@ -16467,7 +16568,7 @@
     "company_name": "Intermountain Healthcare",
     "id": "35682b42-deb3-4bc9-a414-a447d30bc8d9",
     "title": "Summer Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -24086,7 +24187,7 @@
     "company_name": "Moderna",
     "id": "ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37",
     "title": "mRNA Design Co-op - mRNA Design Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -41280,7 +41381,7 @@
     "company_name": "GIRO",
     "id": "79319947-ff13-43ec-ba20-dd86e6a6b401",
     "title": "Front-End Web Development Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -53289,7 +53390,7 @@
     "company_name": "Toyota Research Institute",
     "id": "d9d64ad1-bfcf-465d-90e1-bad73dcb61da",
     "title": "Robotics Intern - Prototyping and Robotics Operations",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -54474,7 +54575,7 @@
     "company_name": "APEX Analytix",
     "id": "68916cbe-97cc-414d-8732-d68540a99d35",
     "title": "Product Management Intern - DevOps",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -59724,7 +59825,7 @@
     "company_name": "Instil Software Ltd",
     "id": "30bd4dfd-b823-4a01-841f-76c3c17f0de1",
     "title": "Software Engineer Placement Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -94599,7 +94700,7 @@
     "company_name": "Toyota Research Institute",
     "id": "c856142a-f394-49c5-b12d-1b6b4aaade29",
     "title": "Robotics Intern - Human-Robot Interaction",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -99584,7 +99685,7 @@
     "company_name": "Toyota Research Institute",
     "id": "adf27a1a-83ec-43d1-9803-5725ebe314bc",
     "title": "Robotics Research Intern - Manipulation",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -109932,7 +110033,7 @@
     "company_name": "Corning",
     "id": "b2d11e7f-5df2-478b-bced-42cf9f6b3b8f",
     "title": "Haptic Metrology & Stylus Tablet Development Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -124227,7 +124328,7 @@
     "company_name": "Toyota Research Institute",
     "id": "e3c3ec07-903b-4d30-ab26-7781d86dbcb9",
     "title": "Human Interactive Driving Research Intern - Perception for Driving at the Limits",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -124253,7 +124354,7 @@
     "company_name": "Toyota Research Institute",
     "id": "7f61dfdd-f708-4cc6-9b60-e611d259033f",
     "title": "Human Interactive Driving Research Intern - Decision-Making for Driving at the Limits",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -153767,7 +153868,7 @@
     "company_name": "Intel",
     "id": "4682062a-174a-4af2-b268-ac033f270793",
     "title": "AI Hardware Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -204007,7 +204108,7 @@
     "company_name": "Visa",
     "id": "bc9b8b9a-3e10-4a78-965e-9f4778893a71",
     "title": "Staff Research Scientist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -244717,7 +244818,7 @@
     "company_name": "Visa",
     "id": "5f405c1a-fcc4-4c61-996b-826be17bfb30",
     "title": "Research Scientist Intern - Quantum",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -301313,7 +301414,7 @@
     "company_name": "Oshkosh",
     "id": "c30bd5ad-aa4e-49e5-9d77-90ebd7322fd1",
     "title": "Supply Chain Data Analytics Intern - Year Round",
-    "active": false,
+    "active": true,
     "terms": [
       "Fall 2026"
     ],
@@ -382053,7 +382154,7 @@
     "company_name": "Hubs.is",
     "id": "6a849ae3-5b64-44ef-8bcc-a7bb32766d9f",
     "title": "Product Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -416550,32 +416651,6 @@
   },
   {
     "date_updated": 1780659649,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.lever.co/go-cloudforce/a6fc45dd-d6e8-484f-8254-1b1f69dff362",
-    "company_name": "Cloudforce",
-    "title": "Cloud Solutions Intern",
-    "locations": [
-      "National Harbor, Maryland"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "ddf83ab4-5c6c-4801-b63a-692b115f69b9",
-    "date_posted": 1775646936,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1780659649,
     "sponsorship": "Other",
     "active": false,
     "degrees": [
@@ -422054,32 +422129,6 @@
     "degrees": [
       "Associate's"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1780319640,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://external-canoncareers.icims.com/jobs/34090/software-intern/job",
-    "company_name": "Canon",
-    "title": "Software Intern",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "23f03587-d1ec-4156-bd12-6919cd67c504",
-    "date_posted": 1775646677,
-    "company_url": "",
-    "is_visible": true,
     "_sources": [
       "simplify-2026"
     ]
@@ -442666,6 +442715,32 @@
     "degrees": [
       "Bachelor's"
     ],
+    "url": "https://external-canoncareers.icims.com/jobs/34092/software-intern/job",
+    "company_name": "Canon",
+    "title": "Software Intern",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "category": "Software Engineering",
+    "source": "AlmondCroffle",
+    "id": "fba057be-0297-4b93-a9a2-b7a65a1a309e",
+    "date_posted": 1776349097,
+    "company_url": "",
+    "is_visible": true,
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1778679388,
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": false,
+    "degrees": [
+      "Bachelor's"
+    ],
     "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/US-TX-Austin/Software-Quality-Engineer-Intern---Summer-2026_316652",
     "company_name": "CACI",
     "title": "Software Quality Engineer Intern",
@@ -455221,32 +455296,6 @@
     "source": "AlmondCroffle",
     "id": "f43a9396-7c89-4fa7-bfd1-eca8533895fb",
     "date_posted": 1777637092,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1777633706,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://careers-urbanscience.icims.com/jobs/5169/software-engineering-intern--summer-2026---detroit%2c-mi/job",
-    "company_name": "Urban Science",
-    "title": "Software Engineering Intern",
-    "locations": [
-      "Detroit, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "5444dedd-bd6e-4b62-959f-21f6dc2ca6ac",
-    "date_posted": 1775645242,
     "company_url": "",
     "is_visible": true,
     "_sources": [
@@ -488080,32 +488129,6 @@
       "Bachelor's",
       "Master's"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1775647598,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": true,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.lever.co/go-cloudforce/cf2f1855-3ad7-4d4a-a100-2e627f703af4",
-    "company_name": "Cloudforce",
-    "title": "AI Agent Builder Intern",
-    "locations": [
-      "National Harbor, MD"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "source": "AlmondCroffle",
-    "id": "c635048f-2bb2-4949-b1ab-bd8c0d76ec14",
-    "date_posted": 1775647598,
-    "company_url": "",
-    "is_visible": true,
     "_sources": [
       "simplify-2026"
     ]
