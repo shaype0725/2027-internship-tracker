@@ -1,9 +1,10 @@
-# Data Science, AI & Machine Learning (1812)
+# Data Science, AI & Machine Learning (1813)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Seven Research](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | Machine Learning Engineer Intern | NYC | Summer 2027 | 2026-12-05 | 0 | simplify-2026 |
 | [TerraPower](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) | Operations Technical Data Intern | Everett, WA | Summer 2027 | 2026-12-05 | 0 | simplify-2026 |
 | [Preference Model](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true) | Research Fellow - Alignment & Safety | SF | Winter 2027, Summer 2027 | 2026-12-05 | 0 | simplify-2026 |
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) | Full Stack Data Engineer Co-op | Atlanta, GA | N/A | 2026-12-04 | 1 | simplify-2026 |
