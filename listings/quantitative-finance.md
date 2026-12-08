@@ -1,9 +1,12 @@
-# Quantitative Finance (192)
+# Quantitative Finance (194)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Validus Risk Management](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Macro Strategies Intern Co-op | Toronto, ON, Canada | Winter 2027 | 2026-12-08 | 0 | simplify-2026 |
+| [Kroll Bond Rating Agency](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | Quantitative Modeling Intern | NYC | Summer 2027 | 2026-12-08 | 0 | simplify-2026 |
+| [Arthur J. Gallagher & Co.](https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us) | Actuarial Intern | Leeds, UK | Summer 2027 | 2026-12-08 | 0 | simplify-2026 |
 | [MerQube](https://job-boards.greenhouse.io/merqube/jobs/4734604006) | Financial Engineering Intern | NYC | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [Rabobank](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162) | GEM Summer Commodities Intern | NYC | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [Keyrock](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true) | DeFi Quantitative Research Intern - Digital Assets Market Making | London, UK, Brussels, Belgium | Spring 2027 | 2026-12-06 | 2 | simplify-2026 |
@@ -173,7 +176,6 @@
 | [DRW](https://job-boards.greenhouse.io/drweng/jobs/7957243) | Quantitative Trading Analyst Intern | London, UK | Summer 2027 | 2026-07-13 | 148 | simplify-2026 |
 | [Arrowstreet Capital](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506) | Quantitative Developer Intern | Boston, MA | Summer 2027 | 2026-07-10 | 151 | simplify-2026 |
 | [Arrowstreet Capital](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505) | Quantitative Researcher Intern | Boston, MA | Summer 2027 | 2026-07-10 | 151 | simplify-2026 |
-| [Jump Trading](https://boards.greenhouse.io/embed/job_app?token=8049938) | Campus Quantitative Researcher Intern - PhD | Chicago, IL, NYC | Summer 2027 | 2026-07-08 | 153 | simplify-2026 |
 | [Flow Traders](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | Quantitative Trading Intern | NYC | Summer 2027 | 2026-07-08 | 153 | simplify-2026 |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet/jobs/8621450002) | Trading Desk Operations Engineer | NYC | N/A | 2026-07-07 | 154 | simplify-2026 |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet/jobs/8617344002) | Quantitative Trader | NYC | N/A | 2026-07-06 | 155 | simplify-2026 |
