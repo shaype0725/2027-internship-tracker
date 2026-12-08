@@ -1,5 +1,26 @@
 [
   {
+    "date_updated": 1796710041,
+    "url": "https://go.vansh.nyc/1UO",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Samsung Semiconductor",
+    "title": "Generative AI Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "1444e76d-1f91-4069-9c39-58e68600deca",
+    "date_posted": 1796708421,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796706411,
     "url": "https://go.vansh.nyc/1UN",
     "locations": [
@@ -32371,7 +32392,7 @@
     "company_name": "Alexion",
     "id": "9e91688a-6bad-488e-8e45-b49824eba783",
     "title": "Business Partner Intern - Business Partner",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -62991,7 +63012,7 @@
     "company_name": "Canadian Strategic Missions",
     "id": "0398ec3d-cdf1-4c12-9aab-b7ff257065b7",
     "title": "Engineering Intern - Labs",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
