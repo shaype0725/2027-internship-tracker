@@ -1,4 +1,4 @@
-# Other (1952)
+# Other (1953)
 
 [← back to index](../README.md)
 
@@ -38,6 +38,7 @@
 | [Samsung Research America Internship](https://go.vansh.nyc/1V7) | Computational Designer, 3D Specialist Intern | San Francisco, CA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Samsung Research America Internship](https://go.vansh.nyc/1V8) | Computational Designer Intern | San Francisco, CA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Smartsheet Job Ads](https://go.vansh.nyc/1V5) | Software Engineering Intern, Knowledge Graph | Bellevue, WA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Troon](https://go.vansh.nyc/1WP) | Information Technology Intern, Security | Scottsdale, AZ |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [HRL Laboratories, LLC](https://go.vansh.nyc/1V3) | GNC Embedded Software Engineer Co-op | Malibu, CA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Innovative Defense Technologies](https://go.vansh.nyc/1UY) | AI Software Engineer Intern | Mt Laurel, NJ, Arlington, VA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Innovative Defense Technologies](https://go.vansh.nyc/1UX) | Tactical Software Engineer Intern | Mt Laurel, NJ |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
