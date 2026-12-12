@@ -50,8 +50,8 @@ Auto-generated. Do not hand-edit.
 | [Method](https://job-boards.greenhouse.io/method/jobs/8207585003) | Product Management Intern | Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada | 2026-11-20 | 21 |
 | [Method](https://job-boards.greenhouse.io/method/jobs/8207611003) | Product Management Resident Intern | London, UK | 2026-11-20 | 21 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) | Product Management Intern | NYC | 2026-11-20 | 21 |
-| [CAS](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1) | Product Management in AI for Chemistry Fellow | Columbus, OH | 2026-11-20 | 21 |
-| [CAS](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) | Product Management Intern | Columbus, OH | 2026-11-20 | 21 |
+| [CAS](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1) | Product Management in AI for Chemistry Fellow | Columbus, OH | 2026-11-20 | 22 |
+| [CAS](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) | Product Management Intern | Columbus, OH | 2026-11-20 | 22 |
 | [CSAA Insurance Group](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004) | Product Strategy & Development Intern | Arizona | 2026-11-20 | 22 |
 | [Walmart](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) | MBA Product Manager Intern - MBA | Bentonville, AR | 2026-11-20 | 22 |
 | [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009) | Product Intern | London, UK | 2026-11-18 | 23 |
