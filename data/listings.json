@@ -1,5 +1,1104 @@
 [
   {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Infleqtion",
+    "id": "fbd137b9-267c-4610-bdde-cba470f000ff",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312931,
+    "date_posted": 1797312641,
+    "url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
+    "locations": [
+      "Madison, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Infleqtion",
+    "id": "db5993e3-db90-4772-a60b-484a327a7631",
+    "title": "Test Automation Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312931,
+    "date_posted": 1797312634,
+    "url": "https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply",
+    "locations": [
+      "Louisville, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "TP-ICAP",
+    "id": "5af4db9b-d093-4d60-8bd5-46881a74b612",
+    "title": "Business Management & Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312930,
+    "date_posted": 1794873600,
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/TP-ICAP",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Infleqtion",
+    "id": "01621fc8-7548-4424-b9ad-9317028540a5",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312926,
+    "date_posted": 1797312632,
+    "url": "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Infleqtion",
+    "id": "0b8e2309-9c13-43ee-a9b6-83e5e78b800e",
+    "title": "Quantum Physicist Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312925,
+    "date_posted": 1797312631,
+    "url": "https://apply.workable.com/coldquanta/j/084601DB2C/apply",
+    "locations": [
+      "Madison, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Infleqtion",
+    "id": "3110c179-5239-40a6-a1e8-ba315e63e819",
+    "title": "QGG Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312921,
+    "date_posted": 1797312630,
+    "url": "https://apply.workable.com/coldquanta/j/7AB448C2A1/apply",
+    "locations": [
+      "Louisville, KY"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Marmon Holdings",
+    "id": "0f80db18-60f6-4f36-bbdf-90105dab9e42",
+    "title": "Fiber Optics Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797312825,
+    "date_posted": 1796342400,
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Norfolk-VA/Fiber-Optics-Engineering-Intern_JR0000047399",
+    "locations": [
+      "Norfolk, VA"
+    ],
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Snap",
+    "id": "4946fa27-6e67-48ef-8e6b-8f4c08d8362b",
+    "title": "Software Engineer Intern - Summer 2027",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312781,
+    "date_posted": 1797206400,
+    "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
+    "locations": [
+      "LA",
+      "NYC",
+      "Bellevue, WA",
+      "Sunnyvale, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Snap",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Snap",
+    "id": "b3ddcee8-e7c1-48de-a8aa-a432dbafdc07",
+    "title": "Machine Learning Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797312781,
+    "date_posted": 1797206400,
+    "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
+    "locations": [
+      "LA",
+      "Bellevue, WA",
+      "Sunnyvale, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Snap",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Marmon Holdings",
+    "id": "f7cbdd42-8cdc-4b6e-b4c4-423f0c120dbd",
+    "title": "Data Science and Business Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797312601,
+    "date_posted": 1796342400,
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415",
+    "locations": [
+      "Manchester, NH"
+    ],
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Marmon Holdings",
+    "id": "121cb70d-ed8d-4cdc-a57b-2169a6b814bc",
+    "title": "Data Scientist Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797312601,
+    "date_posted": 1796342400,
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387",
+    "locations": [
+      "Hartselle, AL"
+    ],
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797311441,
+    "url": "https://go.vansh.nyc/216",
+    "locations": [
+      "Tampa, FL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "University of South Florida",
+    "title": "Cybersecurity Analyst Student Assistant Intern",
+    "source": "vanshb03",
+    "id": "bf377cff-d663-49bc-9d32-da9321518832",
+    "date_posted": 1797206400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797311339,
+    "url": "https://go.vansh.nyc/215",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Tahoe Therapeutics",
+    "title": "Machine Learning Research Intern",
+    "source": "vanshb03",
+    "id": "948ab932-5b3c-4aeb-b8f5-ffdac3cbcb6e",
+    "date_posted": 1773770703,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797311163,
+    "url": "https://go.vansh.nyc/214",
+    "locations": [
+      "Madison, WI",
+      "Chicago, IL",
+      "Louisville, CO"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Infleqtion",
+    "title": "Embedded Systems Intern, Time-Sensitive Networks",
+    "source": "vanshb03",
+    "id": "d4869f96-9c90-4ddc-ab9f-b6d9a085d4f2",
+    "date_posted": 1797309058,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797311103,
+    "url": "https://go.vansh.nyc/212",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Panasonic Holdings",
+    "title": "Legal Technology & AI Intern",
+    "source": "vanshb03",
+    "id": "20c739ab-e5fa-4454-b465-e4c68f0cd190",
+    "date_posted": 1797270960,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Infleqtion",
+    "id": "e9014c8d-c8f6-4711-85e7-e93bb3c39779",
+    "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797309228,
+    "date_posted": 1797309060,
+    "url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
+    "locations": [
+      "Madison, WI",
+      "Chicago, IL",
+      "Louisville, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Infleqtion",
+    "id": "2d5d2857-38b6-4593-a92d-e5aca87eac88",
+    "title": "Embedded Systems Intern - Distributed Online Decoders",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797309228,
+    "date_posted": 1797309071,
+    "url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply",
+    "locations": [
+      "Madison, WI",
+      "Chicago, IL",
+      "Louisville, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Infleqtion",
+    "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
+    "title": "Embedded Systems Intern - Time-Sensitive Networks",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797309225,
+    "date_posted": 1797309058,
+    "url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
+    "locations": [
+      "Madison, WI",
+      "Chicago, IL",
+      "Louisville, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797307775,
+    "url": "https://go.vansh.nyc/20f",
+    "locations": [
+      "Scotts Valley, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Heron Power",
+    "title": "Software Engineering Intern, Connected Systems",
+    "source": "vanshb03",
+    "id": "891b9968-12e5-40bb-9227-4f5adf2dc7f3",
+    "date_posted": 1797284948,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Seaman Corporation",
+    "id": "1564c6b4-4e31-4f3b-8331-7be1d61961b1",
+    "title": "Product Management & Pricing Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797306851,
+    "date_posted": 1796792400,
+    "url": "https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207",
+    "locations": [
+      "Wooster, OH"
+    ],
+    "company_url": "https://simplify.jobs/c/Seaman-Corporation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Celestica",
+    "id": "a3776356-7058-4240-a1a8-19d139ff2f60",
+    "title": "Engineering AI Development Intern",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1797303473,
+    "date_posted": 1797303241,
+    "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Celestica",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Celestica",
+    "id": "24427f4a-93ea-4b18-969a-aa9290346005",
+    "title": "Engineering Data Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797303471,
+    "date_posted": 1797303241,
+    "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Celestica",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Celestica",
+    "id": "6d94baea-2775-4813-aa04-5d513d0d42d4",
+    "title": "Supply Chain Management Data Analyst Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797303469,
+    "date_posted": 1797303239,
+    "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Celestica",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Celestica",
+    "id": "41aedfe5-baa3-4055-9e28-2082a63060e2",
+    "title": "Student Intern - Software & Hardware Engineer",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797303469,
+    "date_posted": 1797303238,
+    "url": "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
+    "locations": [
+      "Austin, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/Celestica",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Celestica",
+    "id": "499a77d3-294b-4b79-a346-5ef12c0d627d",
+    "title": "AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797303469,
+    "date_posted": 1797303237,
+    "url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors",
+    "locations": [
+      "Ontario, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Celestica",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "AMETEK",
+    "id": "814af00e-7e42-4e28-a122-151a68e378c1",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797303460,
+    "date_posted": 1797303190,
+    "url": "https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors",
+    "locations": [
+      "Leicester, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/AMETEK",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "AMETEK",
+    "id": "d681ce12-cd78-42f9-a84a-627d1dce9a38",
+    "title": "FPGA Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797303420,
+    "date_posted": 1797303203,
+    "url": "https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?ats=successfactors",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/AMETEK",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Celestica",
+    "id": "1cc94466-7d0a-4641-af17-aa8aa829bd28",
+    "title": "Student Intern - Analytics Centre of Excellence",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797303247,
+    "date_posted": 1797303240,
+    "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Celestica",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "AMETEK",
+    "id": "e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a",
+    "title": "Engineering Automation and AI Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797303247,
+    "date_posted": 1797303202,
+    "url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/AMETEK",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "AMETEK",
+    "id": "c6a8cfa9-cef9-4b3c-adcb-3af64beb10db",
+    "title": "AI & Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797303247,
+    "date_posted": 1797303194,
+    "url": "https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors",
+    "locations": [
+      "Houston, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/AMETEK",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "AMETEK",
+    "id": "2e667874-147e-40bc-a266-2cf266805e01",
+    "title": "AI Automation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797303247,
+    "date_posted": 1797303190,
+    "url": "https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors",
+    "locations": [
+      "Orange, CA",
+      "Irvine, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/AMETEK",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Tahoe Therapeutics",
+    "id": "967005eb-f830-4e31-9967-34d42c0c806e",
+    "title": "Machine Learning Research Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797303062,
+    "date_posted": 1797303020,
+    "url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
+    "locations": [
+      "South SF"
+    ],
+    "company_url": "https://simplify.jobs/c/Tahoe-Therapeutics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "WSP",
+    "id": "f28407d6-37e5-4b06-a576-4fa678c7f7d1",
+    "title": "GIS Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797302702,
+    "date_posted": 1797302526,
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961",
+    "locations": [
+      "Lakewood, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/WSP",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD",
+      "Associate's",
+      "Certificate"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "WSP",
+    "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
+    "title": "Data Science Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797302702,
+    "date_posted": 1797302523,
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
+    "locations": [
+      "Exton, PA"
+    ],
+    "company_url": "https://simplify.jobs/c/WSP",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD",
+      "Associate's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "WSP",
+    "id": "ef6d12da-5c94-4dc2-b452-955fce887ee0",
+    "title": "Advanced Energy Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797302521,
+    "date_posted": 1797302500,
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952",
+    "locations": [
+      "Clifton Park, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/WSP",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Airbus",
+    "id": "c5469abf-d473-4838-abe5-418cf42238c6",
+    "title": "Engineering Applications Developer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797301104,
+    "date_posted": 1797206400,
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
+    "locations": [
+      "Wichita, KS"
+    ],
+    "company_url": "https://simplify.jobs/c/Airbus",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Skydio",
+    "id": "c51b1349-db9b-4254-ad29-b6824205d853",
+    "title": "Camera Systems Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797300723,
+    "date_posted": 1797292800,
+    "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Skydio",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797300627,
+    "url": "https://go.vansh.nyc/1m3",
+    "locations": [
+      "Farmer's Branch, TX"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Aechelon Technology",
+    "title": "Junior Software Engineer Intern, RTK",
+    "source": "vanshb03",
+    "id": "7c7f1bb6-c0a0-4187-acf8-32ac98907ddb",
+    "date_posted": 1786652313,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797300363,
+    "url": "https://go.vansh.nyc/20Q",
+    "locations": [
+      "Ann Arbor, MI",
+      "Phoenix, AZ"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "KLA",
+    "title": "Software Engineer Intern, Tooling Analytics & Automation",
+    "source": "vanshb03",
+    "id": "de831003-2277-4e5a-b3de-fb3d8a1d30cf",
+    "date_posted": 1797206400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Carnival Corporation",
+    "id": "6d70cd7e-6bc5-41d4-bafa-21b6a0ca620a",
+    "title": "Ecommerce Product Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797300150,
+    "date_posted": 1797299873,
+    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404",
+    "locations": [
+      "Fort Lauderdale, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/Carnival-Corporation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Carnival Corporation",
+    "id": "08c52f5e-b5a7-49ac-b1df-fb4a54a4b700",
+    "title": "Casino Marketing Analytics & AI Automation Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797300092,
+    "date_posted": 1797299845,
+    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
+    "locations": [
+      "Seattle, WA",
+      "Miami, FL",
+      "Doral, FL",
+      "Fort Lauderdale, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/Carnival-Corporation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797297079,
+    "url": "https://go.vansh.nyc/19d",
+    "locations": [
+      "Cambridge, MA",
+      "San Francisco, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Lila Sciences",
+    "title": "Agentic and Generative Protein Design Co-op",
+    "source": "vanshb03",
+    "id": "fc6804c5-7d8c-457d-902b-16413a63096d",
+    "date_posted": 1793626736,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797296761,
+    "url": "https://go.vansh.nyc/20O",
+    "locations": [
+      "Boston, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Commonwealth of Massachusetts",
+    "title": "AI Engineering Co-op",
+    "source": "vanshb03",
+    "id": "902f494f-6716-4a35-8ea3-8fa84abf2e7e",
+    "date_posted": 1797292777,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797294986,
     "url": "https://go.vansh.nyc/20G",
     "locations": [
@@ -40,6 +1139,30 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "OneDigital",
+    "id": "0fef4d64-cf8c-4fa8-8869-f54f1676d314",
+    "title": "Retirement Operations Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797294838,
+    "date_posted": 1794787200,
+    "url": "https://onedigital.wd504.myworkdayjobs.com/OneDigital/job/Orlando-FL/Retirement-Intern---Hybrid--Orlando--FL-_R9686",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/OneDigital",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -292,7 +1415,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -319,7 +1444,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -398,7 +1525,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -472,7 +1601,9 @@
     "sponsorship": "Other",
     "degrees": [],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -496,7 +1627,9 @@
     "sponsorship": "Other",
     "degrees": [],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -522,7 +1655,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -745,7 +1880,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2013,7 +3150,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2039,7 +3178,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2267,7 +3408,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2293,7 +3436,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2543,27 +3688,6 @@
     "source": "vanshb03",
     "id": "5d9ea9a0-39f2-4271-96c5-947d09cfc14a",
     "date_posted": 1797287845,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1797287828,
-    "url": "https://go.vansh.nyc/20f",
-    "locations": [
-      "Scotts Valley, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Heron Power",
-    "title": "Software Engineering Intern, Connected Systems",
-    "source": "vanshb03",
-    "id": "891b9968-12e5-40bb-9227-4f5adf2dc7f3",
-    "date_posted": 1797284948,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -4630,7 +5754,7 @@
     "company_name": "GAI Consultants",
     "id": "44bbc1d3-8c83-49c5-8e38-bef2899510b6",
     "title": "Project Analyst Intern - Data and Research",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -6865,7 +7989,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "3d64cb59-0624-49e2-ab52-7465a4f170ca",
     "title": "Data Analyst Intern - Commercial Banking",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -10385,7 +11509,7 @@
     "company_name": "Planet Labs",
     "id": "fddb03c4-5ab3-4b23-9752-167fada38094",
     "title": "Software Engineer Intern - Enterprise AI",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -11383,7 +12507,7 @@
     "company_name": "Zebra Technologies",
     "id": "2a142876-b34d-44b0-8946-a1e19d9e86bd",
     "title": "Product Management Intern - Advanced Data Capture",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -14959,7 +16083,7 @@
     "company_name": "Callaway Golf",
     "id": "2247704b-93b0-4876-ad62-d4f545683157",
     "title": "Business Data Reporting and Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -52545,7 +53669,7 @@
     "company_name": "Leidos",
     "id": "343cb6b0-d922-492a-a64f-cc6b1d26b6d0",
     "title": "Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -61864,7 +62988,7 @@
     "company_name": "Harvard Companies",
     "id": "712ebe2f-ad58-4cd9-9b74-44b35f09a100",
     "title": "AI Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -66814,7 +67938,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -83677,7 +84803,7 @@
     "company_name": "SSI",
     "id": "660c847a-60fb-4269-bd43-e9e2f7ef9f36",
     "title": "Software Developer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -86555,7 +87681,7 @@
     "company_name": "ECM Tek",
     "id": "23e36426-bb74-4b8d-9baa-51a102571c69",
     "title": "Developer Intern - Python Development",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -112526,7 +113652,7 @@
     "company_name": "Pika",
     "id": "bdd3a0f8-3d9c-4fba-9550-fba440691018",
     "title": "Applied AI Engineer Intern - Creative Experiences",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -117933,27 +119059,6 @@
   },
   {
     "date_updated": 1794056958,
-    "url": "https://go.vansh.nyc/1m3",
-    "locations": [
-      "Farmer's Branch, TX"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Aechelon Technology",
-    "title": "Junior Software Engineer Intern, RTK",
-    "source": "vanshb03",
-    "id": "7c7f1bb6-c0a0-4187-acf8-32ac98907ddb",
-    "date_posted": 1786652313,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794056958,
     "url": "https://go.vansh.nyc/1m4",
     "locations": [
       "Remote",
@@ -119366,7 +120471,7 @@
     "company_name": "Keysight Technologies",
     "id": "4b21b691-3465-4007-add7-aeb6cdb3ba00",
     "title": "Agentic AI PhD Intern - Modeling Agent",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2027"
     ],
@@ -127289,7 +128394,7 @@
     "company_name": "Resonetics",
     "id": "b2ae7df2-19b2-4b1f-b53d-3f87939f8ed2",
     "title": "HR AI Automation Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -142850,28 +143955,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793628356,
-    "url": "https://go.vansh.nyc/19d",
-    "locations": [
-      "Cambridge, MA",
-      "San Francisco, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Lila Sciences",
-    "title": "Agentic and Generative Protein Design Co-op",
-    "source": "vanshb03",
-    "id": "fc6804c5-7d8c-457d-902b-16413a63096d",
-    "date_posted": 1793626736,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -181220,7 +182303,7 @@
     "company_name": "Flagship Pioneering",
     "id": "10347b2a-79ed-4cbc-991c-51a991fedf60",
     "title": "Bioinformatics Data Engineering Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -181247,7 +182330,7 @@
     "company_name": "Flagship Pioneering",
     "id": "4a9c560a-71b3-4d43-9fa2-b6bac7524628",
     "title": "AI/ML Engineering Co-op - SAGE Platform",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -189345,7 +190428,7 @@
     "company_name": "RTX",
     "id": "3acab1ad-8c1c-4e51-b8d6-95ea67db24c1",
     "title": "Software Engineer Co-op",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -193041,7 +194124,7 @@
     "company_name": "Expedia Group",
     "id": "a99e2f5f-e8a1-4b4f-9c09-643e09df2f89",
     "title": "Machine Learning Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -197851,7 +198934,7 @@
     "company_name": "RTX",
     "id": "a5702f5f-906d-4b1f-8b18-e4034368a2cb",
     "title": "Software Engineer Co-op",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -206819,7 +207902,7 @@
     "company_name": "Moment Energy",
     "id": "beddfbb4-6c11-44f3-907f-f17ecccb14b4",
     "title": "Test Engineering Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -207511,7 +208594,7 @@
     "company_name": "Live Nation Entertainment",
     "id": "965788be-07b4-4640-984c-ea792247b602",
     "title": "Venue Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -236711,7 +237794,7 @@
     "company_name": "Antares Nuclear",
     "id": "ab9d6fe2-4418-4dc1-b625-1960b7c14166",
     "title": "Electrical Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -245237,7 +246320,7 @@
     "company_name": "Intel",
     "id": "8d699dd6-89fb-4c17-8319-47d01a7f9bf3",
     "title": "Research Scientist Intern - Graphics - ML",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -262320,7 +263403,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -267144,7 +268227,7 @@
     "company_name": "Flex",
     "id": "1ce187ae-c250-4b22-8bee-28e3422d6cba",
     "title": "Manufacturing Data & Analytics Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -267254,7 +268337,7 @@
     "company_name": "Waymo",
     "id": "f42adf96-f242-4f29-8953-d237b9a04ad2",
     "title": "Learning-Based Behavior Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -284634,7 +285717,7 @@
     "company_name": "MBDA",
     "id": "aa3c83d6-07d6-42b6-8f0d-a6922438b781",
     "title": "Software Engineer - Undergraduate Placement",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -284660,7 +285743,7 @@
     "company_name": "MBDA",
     "id": "8c99415f-da68-4a3b-b2eb-ba83bc24e6dc",
     "title": "Weapon System Simulation & Experimentation Engineer - Undergraduate Placement",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -292976,7 +294059,7 @@
     "company_name": "Lyft",
     "id": "d6f03a28-3a65-4557-acdc-30acdc9937bd",
     "title": "Data Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -319211,7 +320294,7 @@
     "company_name": "Sun Life",
     "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
     "title": "Associate Software Engineer",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -339253,7 +340336,7 @@
     "company_name": "Booz Allen",
     "id": "097e5358-9e45-41e0-86bc-5289976e1828",
     "title": "Systems Engineer Intern - Summer Games",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -350070,7 +351153,7 @@
     "company_name": "Tesla",
     "id": "8b74bc73-21bb-499c-a67a-d34845246a91",
     "title": "Backend Engineer Intern - Infrastructure Engineering",
-    "active": false,
+    "active": true,
     "terms": [
       "Winter 2027",
       "Spring 2027"
@@ -418041,7 +419124,7 @@
     "company_name": "Pika",
     "id": "99cfa529-cdea-4b33-896c-40df0577187c",
     "title": "Research Intern - BS/MS/PhD",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -419653,7 +420736,7 @@
     "company_name": "Rakuten International",
     "id": "4dc5f31e-e744-4c5c-ac98-baeb6b6f17f3",
     "title": "Software Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Fall 2026"
     ],
@@ -499120,32 +500203,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Zoox",
-    "id": "72ebfd2f-c6d5-4867-b8cc-d6d310494d30",
-    "title": "PhD Research Intern - Offline Driving Intelligence",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776561481,
-    "date_posted": 1776560831,
-    "url": "https://jobs.lever.co/zoox/07681120-7f8d-4431-a293-daf2485244fa/apply",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Zoox",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
     ]
   },
   {
