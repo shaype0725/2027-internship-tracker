@@ -2,6 +2,117 @@
   {
     "source": "Simplify",
     "category": "Software",
+    "company_name": "Judi Health",
+    "id": "5e81a85a-92fb-4a58-8c19-201f3218a793",
+    "title": "AI Solutions Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797328088,
+    "date_posted": 1794340580,
+    "url": "https://job-boards.greenhouse.io/judihealth/jobs/5477146008",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Judi-Health",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797325725,
+    "url": "https://go.vansh.nyc/21d",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "title": "Software Development Intern, Multi-Mission Planning Development",
+    "source": "vanshb03",
+    "id": "d66346d3-799a-4e8a-80ac-06fdead147cb",
+    "date_posted": 1797067901,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797325544,
+    "url": "https://go.vansh.nyc/21b",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "CarMax",
+    "title": "Software Engineering Intern, HR Platform",
+    "source": "vanshb03",
+    "id": "7bb8dbb2-6eb3-493d-9212-457c6e4cfb40",
+    "date_posted": 1797292800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797322167,
+    "url": "https://go.vansh.nyc/219",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Infleqtion",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "0552db29-1c93-4335-a04f-4df5a227afc2",
+    "date_posted": 1797292800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797322167,
+    "url": "https://go.vansh.nyc/21a",
+    "locations": [
+      "Madison, WI"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Infleqtion",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "71b57119-5688-497d-912a-aa9417de1079",
+    "date_posted": 1797292800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
     "company_name": "Infleqtion",
     "id": "fbd137b9-267c-4610-bdde-cba470f000ff",
     "title": "Software Engineer Intern",
@@ -21,7 +132,8 @@
     "degrees": [],
     "_sources": [
       "simplify-2026",
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -96,7 +208,8 @@
     "degrees": [],
     "_sources": [
       "simplify-2026",
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2373,7 +2486,7 @@
     "company_name": "Heron Power",
     "id": "ef7bd04c-37a0-4a34-98bf-2f24c8fe1fbf",
     "title": "Software Engineer Intern - Connected Systems",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -3584,7 +3697,7 @@
     "company_name": "CVS Health",
     "id": "a0bdfddc-2a81-40ef-8447-c934606b4bce",
     "title": "Data Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -8658,7 +8771,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -10292,7 +10407,7 @@
     "company_name": "Northrop Grumman",
     "id": "d39beb77-3c15-49b6-8a52-40a711874804",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -12664,7 +12779,7 @@
     "company_name": "Basecamp Research",
     "id": "1cf44b0c-c143-4947-bd84-fbd79815e2a0",
     "title": "AI for Biology Fellow",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027",
       "Summer 2027"
@@ -19592,7 +19707,7 @@
     "company_name": "Amentum",
     "id": "cadd828d-df7f-40a4-861d-864cb6528cec",
     "title": "Digital & Logic Design Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -19964,7 +20079,7 @@
     "company_name": "T-Mobile",
     "id": "5b886f7c-08b3-4429-93f8-9cb0480fe658",
     "title": "Software Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -32661,7 +32776,7 @@
     "company_name": "Life Time",
     "id": "7611c125-a5f0-4261-9d93-689cee0f804b",
     "title": "Digital Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -39813,7 +39928,7 @@
     "company_name": "Red Bull",
     "id": "e4c91584-a7b7-425d-8e3d-905bb4d7e7ce",
     "title": "Data Analytics & CRM Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -70252,7 +70367,7 @@
     "company_name": "Red Bull",
     "id": "5a0d7972-1370-47d6-bacf-3777c937018d",
     "title": "RBII Team Analysis Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -80728,7 +80843,7 @@
     "company_name": "Amperity",
     "id": "9899cc5e-cd33-4e2f-bb15-2a840111ad55",
     "title": "Software Development Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -194667,7 +194782,7 @@
     "company_name": "KeyBank",
     "id": "a1713031-4b7f-4d1b-969c-fbfcee4f1a57",
     "title": "Marketing Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -198856,7 +198971,7 @@
     "company_name": "Cigna Group",
     "id": "aaac9d8b-db6b-4050-ad94-8cb5584c0bbd",
     "title": "Business Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -227897,7 +228012,7 @@
     "company_name": "Paccar",
     "id": "181ea72a-d756-49f3-86a6-3bd4b8657651",
     "title": "Summer Intern - Customer Experience Analytics - Vehicle Support Center",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -244511,7 +244626,7 @@
     "company_name": "Varda Space",
     "id": "892a9689-16bc-4820-974a-056fab823d5f",
     "title": "Mission Operations Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -285456,7 +285571,7 @@
     "company_name": "North Atlantic Industries",
     "id": "0c894f36-0b46-44e0-a2f3-ffe86146935f",
     "title": "Electrical Design Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -320294,7 +320409,7 @@
     "company_name": "Sun Life",
     "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
     "title": "Associate Software Engineer",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -321147,7 +321262,7 @@
     "company_name": "Wonder",
     "id": "b81b2217-a688-46b8-83b5-2249cb117104",
     "title": "Process and Data Analysis Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -352801,7 +352916,7 @@
     "company_name": "Booz Allen",
     "id": "8a398659-4aa5-4cf4-a9d1-222302c48e50",
     "title": "Software Developer Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -393989,7 +394104,7 @@
     "company_name": "TikTok",
     "id": "04b480ff-ebb0-42e4-b8b2-91fc9a145fe2",
     "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
