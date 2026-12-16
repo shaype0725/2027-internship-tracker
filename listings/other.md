@@ -1,9 +1,10 @@
-# Other (2041)
+# Other (2046)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Lucid Motors](https://go.vansh.nyc/22a) | IT Applications Engineering Intern | Newark, CA |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CoBot](https://go.vansh.nyc/229) | AI Research Engineer Intern | Santa Clara, CA |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CoBot](https://go.vansh.nyc/226) | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CoBot](https://go.vansh.nyc/227) | SWE Intern, Autonomy - Rising Senior | Santa Clara, CA |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -22,6 +23,10 @@
 | [ATSG](https://go.vansh.nyc/21s) | Enterprise Data Analytics Intern, ATG | Wilmington, OH |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Businessolver](https://go.vansh.nyc/21z) | Software Engineer Intern | Remote, United States |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Infleqtion](https://go.vansh.nyc/214) | Embedded Systems Intern, Time-Sensitive Networks | Madison, WI, Chicago, IL, Louisville, CO |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Mouser](https://go.vansh.nyc/22c) | Software Development Engineer Intern | Mansfield, TX |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Mouser](https://go.vansh.nyc/22d) | Systems Engineer Intern | Mansfield, TX |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Mouser](https://go.vansh.nyc/22e) | Artificial Intelligence Development Intern | Mansfield, TX |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
+| [NVIDIA](https://go.vansh.nyc/22b) | Industrial Automation and Simulation Intern, Omniverse Product Management | Canada, Santa Clara, CA, United States |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [M&T Bank](https://go.vansh.nyc/21V) | Mortgage Servicing Analytics Intern | Amherst, NY |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CACI](https://go.vansh.nyc/21W) | Software Development Engineer Intern | Remote, United States |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
 | [University of Arkansas](https://go.vansh.nyc/21X) | Cloud Data Integration and Infrastructure Analytics Intern | Fayetteville, AR |  | 2026-12-15 | 1 | vanshb03-2026, vanshb03-2027 |
