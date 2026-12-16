@@ -15,7 +15,7 @@ Ranked by freshness + company tier + role category.
 | 5 | **Salesforce** | AI Builder Intern | NYC | Summer 2027 | 2026-12-14 (2d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) |
 | 6 | **TikTok** | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA |  | 2026-12-16 (0d ago) | [Apply](https://go.vansh.nyc/22F) |
 | 7 | **Intel** | CPU Physical Design Engineer Intern | Austin, TX, Santa Clara, CA | N/A | 2026-12-16 (0d ago) | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135) |
-| 8 | **Lockheed Martin** | Data Engineer Intern | Colorado Springs, CO |  | 2026-12-15 (1d ago) | [Apply](https://go.vansh.nyc/22C) |
+| 8 | **Lockheed Martin** | Data Engineer Intern | Remote, United States |  | 2026-12-15 (1d ago) | [Apply](https://go.vansh.nyc/22J) |
 | 9 | **HUD** | Research Engineer Intern | San Francisco, CA |  | 2026-12-16 (0d ago) | [Apply](https://go.vansh.nyc/22y) |
 | 10 | **AbbVie** | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
 | 11 | **Samsung** | Product Management Intern | Plano, TX | N/A | 2026-12-15 (1d ago) | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (46d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-16 16:52 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-16 19:18 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
