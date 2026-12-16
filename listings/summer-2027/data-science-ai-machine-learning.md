@@ -1,4 +1,4 @@
-# Summer 2027 — AI/ML/Data (868)
+# Summer 2027 — AI/ML/Data (866)
 
 Auto-generated. Do not hand-edit.
 
@@ -62,8 +62,8 @@ Auto-generated. Do not hand-edit.
 | [Synopsys](https://synopsys.avature.net/careers/JobDetail/20082) | Agentic AI Intern | Sunnyvale, CA | 2026-12-11 | 4 |
 | [Mott MacDonald](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) | GIS Intern | Charleston, WV | 2026-12-11 | 4 |
 | [Allianz](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors) | Graduate Data Science Intern | Minneapolis, MN | 2026-12-11 | 4 |
-| [TikTok](https://lifeattiktok.com/search/7716921021072296245) | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | 2026-12-11 | 4 |
-| [TikTok](https://lifeattiktok.com/search/7717552744619428101) | Machine Learning Engineer Intern - TikTok Privacy and Security | San Jose, CA | 2026-12-11 | 4 |
+| [TikTok](https://lifeattiktok.com/search/7716921021072296245) | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | 2026-12-11 | 5 |
+| [TikTok](https://lifeattiktok.com/search/7717552744619428101) | Machine Learning Engineer Intern - TikTok Privacy and Security | San Jose, CA | 2026-12-11 | 5 |
 | [BioMarin](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) | Data Management Science Intern | Remote in USA | 2026-12-11 | 5 |
 | [Lucid Motors](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | ADAS Product Benchmarking & Analytics Intern | Newark, CA | 2026-12-11 | 5 |
 | [The Clearing House](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) | Data & AI Intern | Winston-Salem, NC, NYC | 2026-12-11 | 5 |
@@ -126,7 +126,6 @@ Auto-generated. Do not hand-edit.
 | [Goaly](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true) | AI Research Scientist Intern | Palo Alto, CA | 2026-12-09 | 7 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) | Legal AI Enablement Intern | Santa Clara, CA | 2026-12-09 | 7 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575) | Summer Intern - Research and Development - Connected Experience and Agentic Systems Research | Warren, MI | 2026-12-09 | 7 |
-| [Sanofi](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) | Operational Excellence Digital Analytics Co-op | Framingham, MA | 2026-12-09 | 7 |
 | [EPRI](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | 2026-12-09 | 7 |
 | [Viking Forest Products](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Business Analytics Intern - Trading Operations | Eden Prairie, MN | 2026-12-08 | 7 |
 | [Virginia Green](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) | Applications & Analytics Intern | Richmond, VA | 2026-12-08 | 7 |
@@ -205,7 +204,6 @@ Auto-generated. Do not hand-edit.
 | [Klick](https://jobs.smartrecruiters.com/Klick1/744000164669430) | Associate Data Solutions Consultant Intern | Toronto, ON, Canada | 2026-12-02 | 14 |
 | [Klick](https://jobs.smartrecruiters.com/Klick1/744000164670459) | Associate Analyst Intern | Toronto, ON, Canada | 2026-12-02 | 14 |
 | [Intuitive Surgical](https://jobs.smartrecruiters.com/Intuitive/744000164668289) | Medical Imaging Intern | Sunnyvale, CA | 2026-12-02 | 14 |
-| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) | Summer Intern - AI for Drug Discovery | NYC | 2026-12-02 | 14 |
 | [Revelyst](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) | Marketing Analyst Intern | Irvine, CA | 2026-12-02 | 14 |
 | [Tapestry](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Data Analyst Intern | Jacksonville, FL | 2026-12-02 | 14 |
 | [Atlassian](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) | Financial Data Analyst Intern | SF | 2026-12-02 | 14 |
@@ -503,7 +501,7 @@ Auto-generated. Do not hand-edit.
 | [Uline](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Operations-Analyst-Internship---Summer-2027_R268435) | Operations Analyst Intern | Pleasant Prairie, WI | 2026-10-21 | 56 |
 | [Skydio](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea/application?embed=true) | Wireless Hardware Engineer Intern | San Mateo, CA | 2026-10-20 | 56 |
 | [Metamorphic](https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a/application?embed=true) | Engineering Intern | Palo Alto, CA | 2026-10-20 | 56 |
-| [JP Morgan Chase](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790) | Machine Learning Summer Associate Intern - NLP | Palo Alto, CA, Seattle, WA, NYC | 2026-10-20 | 56 |
+| [JP Morgan Chase](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790) | Machine Learning Summer Associate Intern - NLP | Palo Alto, CA, Seattle, WA, NYC | 2026-10-20 | 57 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111) | AI Research Intern | Palo Alto, CA | 2026-10-20 | 57 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8301854) | 2027 Summer Intern - Multiple Teams | Mountain View, CA | 2026-10-19 | 57 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8283558) | Machine Learning Intern - Simulation & Closed-Loop Training | Mountain View, CA | 2026-10-19 | 57 |
@@ -520,7 +518,7 @@ Auto-generated. Do not hand-edit.
 | [Hilb Group](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866) | Benefits Analytics Intern | Hunt Valley, Cockeysville, MD | 2026-10-16 | 61 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8244128) | Semantics Intern | Mountain View, CA | 2026-10-15 | 61 |
 | [Lawrence Livermore National Laboratory (LLNL)](https://jobs.smartrecruiters.com/LLNL/3743990016610216) | Critical Infrastructure Analysis Graduate Intern - Cyber and Critical Infrastructure Summer Institute | Livermore, CA | 2026-10-15 | 61 |
-| [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557027387) | Researcher Intern - Coreai | Redmond, WA, Mountain View, CA | 2026-10-15 | 61 |
+| [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557027387) | Researcher Intern - Coreai | Redmond, WA, Mountain View, CA | 2026-10-15 | 62 |
 | [American Family Insurance Group](https://amfam.wd1.myworkdayjobs.com/en-US/Careers/job/WI-Madison/Enterprise-Data-Intern_R39510) | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | 2026-10-15 | 62 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540) | Embodied AI Data Scaling Intern - Data Scaling - Embodied AI | Sunnyvale, CA | 2026-10-15 | 62 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535) | Embodied AI Research Intern | Sunnyvale, CA | 2026-10-15 | 62 |
@@ -565,7 +563,7 @@ Auto-generated. Do not hand-edit.
 | [Roblox](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) | Data Scientist PhD Intern | San Mateo, CA | 2026-10-08 | 68 |
 | [IMC Trading](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) | Machine Learning Engineer Intern | NYC | 2026-10-08 | 68 |
 | [Rugged Robotics](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005) | Robotics Software Intern Co-op | Houston, TX | 2026-10-08 | 68 |
-| [TikTok](https://lifeattiktok.com/search/7687630614472149301) | Machine Learning Engineer Intern - Monetization Technology - Ads Core Global | San Jose, CA | 2026-10-08 | 68 |
+| [TikTok](https://lifeattiktok.com/search/7687630614472149301) | Machine Learning Engineer Intern - Monetization Technology - Ads Core Global | San Jose, CA | 2026-10-08 | 69 |
 | [Amazon](https://amazon.jobs/en/jobs/10553765/business-intelligence-engineer-internship-2027-us) | Business Intelligence Engineer Intern | Seattle, WA | 2026-10-08 | 69 |
 | [Amazon](https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) | Data Engineer Intern | Seattle, WA | 2026-10-08 | 69 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305) | Research Intern - Spatial Intelligence | Santa Clara, CA | 2026-10-08 | 69 |
@@ -782,12 +780,12 @@ Auto-generated. Do not hand-edit.
 | [Procter & Gamble](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499) | Data & AI Engineering Intern | Cincinnati, OH | 2026-08-24 | 114 |
 | [C3.ai](https://job-boards.greenhouse.io/c3ascend/jobs/8738917002) | Data Scientist Intern | Redwood City, CA | 2026-08-21 | 116 |
 | [Auto-Owners Insurance](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833) | Predictive Modeler Intern - Summer 2027 | Lansing, MI | 2026-08-21 | 117 |
-| [TikTok](https://lifeattiktok.com/search/7675845333947812149) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA | 2026-08-20 | 117 |
-| [TikTok](https://lifeattiktok.com/search/7675847556668295429) | Machine Learning Engineer Intern | Seattle, WA | 2026-08-20 | 117 |
+| [TikTok](https://lifeattiktok.com/search/7675845333947812149) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA | 2026-08-20 | 118 |
+| [TikTok](https://lifeattiktok.com/search/7675847556668295429) | Machine Learning Engineer Intern | Seattle, WA | 2026-08-20 | 118 |
 | [Fannie Mae](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815) | Data Science Intern - Analytics & Modeling Program | Washington, DC | 2026-08-20 | 118 |
 | [TikTok](https://lifeattiktok.com/search/7670875283026053381) | Machine Learning MLOps Intern - Global Site Reliability Engineering | San Jose, CA | 2026-08-19 | 118 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7675477254269765941/detail) | Machine Learning Engineer Intern - E-Commerce Risk Control - PhD | Seattle, WA | 2026-08-19 | 118 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7675478684795881781/detail) | Machine Learning Engineer Intern - E-Commerce Risk Control - PhD | San Jose, CA | 2026-08-19 | 118 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7675477254269765941/detail) | Machine Learning Engineer Intern - E-Commerce Risk Control - PhD | Seattle, WA | 2026-08-19 | 119 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7675478684795881781/detail) | Machine Learning Engineer Intern - E-Commerce Risk Control - PhD | San Jose, CA | 2026-08-19 | 119 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) | Autonomous Vehicles and Robotics Intern | Santa Clara, CA | 2026-08-19 | 119 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) | Deep Learning Computer Architecture Intern | Santa Clara, CA | 2026-08-19 | 119 |
 | [Dimensional Fund Advisors](https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Internship-in-Global-Client-Group---Data-and-Tools--Undergraduate---Master-s-_2026-9003) | Global Client Group Intern - Data and Tools - Undergraduate and Master's | Austin, TX | 2026-08-18 | 120 |
@@ -803,7 +801,7 @@ Auto-generated. Do not hand-edit.
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279293) | Sales Data Analytics Intern - Summer 2027 | Westerville, OH | 2026-08-13 | 124 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279291) | Sales Data Analytics Intern | Westerville, OH | 2026-08-13 | 124 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279223) | Operations Intern - Summer 2027 | Westerville, OH | 2026-08-13 | 124 |
-| [TikTok](https://lifeattiktok.com/search/7673226686054107445) | Data Science Intern - Advertisement Team | San Jose, CA | 2026-08-13 | 124 |
+| [TikTok](https://lifeattiktok.com/search/7673226686054107445) | Data Science Intern - Advertisement Team | San Jose, CA | 2026-08-13 | 125 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7670364362450733317/detail) | Self-Built Engineer Intern - CDN Platform | San Jose, CA | 2026-08-13 | 125 |
 | [TikTok](https://lifeattiktok.com/search/7672883129493948677) | Machine Learning Engineer Intern - E-Commerce Recommendation Foundation | San Jose, CA | 2026-08-12 | 125 |
 | [TikTok](https://lifeattiktok.com/search/7672881840860940597) | Machine Learning Engineer Intern - E-Commerce Recommendation Foundation | Seattle, WA | 2026-08-12 | 125 |
@@ -821,26 +819,26 @@ Auto-generated. Do not hand-edit.
 | [ByteDance](https://jobs.bytedance.com/en/position/7670855041951795509/detail) | Machine Learning Research Scientist Intern - Seed AI for Science - Atomistic AI | Seattle, WA | 2026-08-07 | 131 |
 | [TikTok](https://lifeattiktok.com/search/7670285031018432773) | LLM Post-training Engineer Intern - Research & Product | San Jose, CA | 2026-08-06 | 132 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7670354800621603125/detail) | Research Scientist Intern - Multimedia Streaming | San Diego, CA | 2026-08-06 | 132 |
-| [TikTok](https://lifeattiktok.com/search/7668396597746862341) | Machine Learning Engineer Intern - Search | Seattle, WA | 2026-08-05 | 132 |
-| [TikTok](https://lifeattiktok.com/search/7670287013157095733) | Data Scientist Intern - VOD Data | San Jose, CA | 2026-08-05 | 132 |
-| [TikTok](https://lifeattiktok.com/search/7668533140146817333) | Data Engineer Intern - Ads Targeting | San Jose, CA | 2026-08-05 | 132 |
+| [TikTok](https://lifeattiktok.com/search/7668396597746862341) | Machine Learning Engineer Intern - Search | Seattle, WA | 2026-08-05 | 133 |
+| [TikTok](https://lifeattiktok.com/search/7670287013157095733) | Data Scientist Intern - VOD Data | San Jose, CA | 2026-08-05 | 133 |
+| [TikTok](https://lifeattiktok.com/search/7668533140146817333) | Data Engineer Intern - Ads Targeting | San Jose, CA | 2026-08-05 | 133 |
 | [TikTok](https://lifeattiktok.com/search/7669683639101884725) | Data Science Intern - TikTok Product | San Jose, CA | 2026-08-05 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7669711968043092229) | Machine Learning Engineer Intern - Commerce Ads - Summer 2027 | San Jose, CA | 2026-08-04 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7669707492914727221) | Machine Learning Engineer Intern - Lead Ads | San Jose, CA | 2026-08-04 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7668383643375257909) | Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce | Seattle, WA | 2026-08-04 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7669700822370945333) | Data Science Intern - TikTok Live | San Jose, CA | 2026-08-04 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7669682935444900149) | Data Science Intern - Integrity and Safety | San Jose, CA | 2026-08-04 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7669709472078170373) | Machine Learning Engineer Intern - App Ads and Gaming | San Jose, CA | 2026-08-04 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7669698648817305909) | Machine Learning Engineer Intern - Search Ads | San Jose, CA | 2026-08-04 | 133 |
-| [TikTok](https://lifeattiktok.com/search/7669693163422845237) | Machine Learning Engineer Intern - Performance Monetization | San Jose, CA | 2026-08-04 | 133 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7668804309487749429/detail) | Research Intern - AI Compute Efficiency & Scheduling | San Jose, CA | 2026-08-04 | 133 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7668802153418475829/detail) | Research Intern - AI Compute Efficiency & Scheduling | Seattle, WA | 2026-08-04 | 133 |
+| [TikTok](https://lifeattiktok.com/search/7669711968043092229) | Machine Learning Engineer Intern - Commerce Ads - Summer 2027 | San Jose, CA | 2026-08-04 | 134 |
+| [TikTok](https://lifeattiktok.com/search/7669707492914727221) | Machine Learning Engineer Intern - Lead Ads | San Jose, CA | 2026-08-04 | 134 |
+| [TikTok](https://lifeattiktok.com/search/7668383643375257909) | Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce | Seattle, WA | 2026-08-04 | 134 |
+| [TikTok](https://lifeattiktok.com/search/7669700822370945333) | Data Science Intern - TikTok Live | San Jose, CA | 2026-08-04 | 134 |
+| [TikTok](https://lifeattiktok.com/search/7669682935444900149) | Data Science Intern - Integrity and Safety | San Jose, CA | 2026-08-04 | 134 |
+| [TikTok](https://lifeattiktok.com/search/7669709472078170373) | Machine Learning Engineer Intern - App Ads and Gaming | San Jose, CA | 2026-08-04 | 134 |
+| [TikTok](https://lifeattiktok.com/search/7669698648817305909) | Machine Learning Engineer Intern - Search Ads | San Jose, CA | 2026-08-04 | 134 |
+| [TikTok](https://lifeattiktok.com/search/7669693163422845237) | Machine Learning Engineer Intern - Performance Monetization | San Jose, CA | 2026-08-04 | 134 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7668804309487749429/detail) | Research Intern - AI Compute Efficiency & Scheduling | San Jose, CA | 2026-08-04 | 134 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7668802153418475829/detail) | Research Intern - AI Compute Efficiency & Scheduling | Seattle, WA | 2026-08-04 | 134 |
 | [TikTok](https://lifeattiktok.com/search/7669700361976809733) | Machine Learning Engineer Intern - Ads Signal & Measurement | San Jose, CA | 2026-08-04 | 134 |
 | [TikTok](https://lifeattiktok.com/search/7668881813744191749) | Machine Learning Infrastructure Engineer Intern - Ads Infrastructure | San Jose, CA | 2026-08-04 | 134 |
 | [TikTok](https://lifeattiktok.com/search/7669702702763018501) | Machine Learning Engineer Intern - Commercial AI-CRM and Transaction | San Jose, CA | 2026-08-04 | 134 |
 | [TikTok](https://lifeattiktok.com/search/7668204438271969589) | Research Scientist Intern - Monetization Technology - Business Integrity | San Jose, CA | 2026-08-03 | 134 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7665457718334425349/detail) | AI Perception Intern - Pico | San Jose, CA | 2026-08-03 | 134 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7667380184615127301/detail) | Research Scientist Intern - Multi-modal Agentic Databases | Seattle, WA | 2026-08-03 | 134 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7665457718334425349/detail) | AI Perception Intern - Pico | San Jose, CA | 2026-08-03 | 135 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7667380184615127301/detail) | Research Scientist Intern - Multi-modal Agentic Databases | Seattle, WA | 2026-08-03 | 135 |
 | [TikTok](https://lifeattiktok.com/search/7662653087863081221) | Machine Learning Engineer Intern - Recommendation | San Jose, CA | 2026-08-03 | 135 |
 | [TikTok](https://lifeattiktok.com/search/7662672554084059445) | Machine Learning Engineer Intern - Trust and Safety | San Jose, CA | 2026-08-03 | 135 |
 | [TikTok](https://lifeattiktok.com/search/7662672903447988485) | Research Scientist Intern - Trust and Safety | Seattle, WA | 2026-08-03 | 135 |
