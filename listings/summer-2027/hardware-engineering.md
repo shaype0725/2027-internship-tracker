@@ -1,4 +1,4 @@
-# Summer 2027 — Hardware (349)
+# Summer 2027 — Hardware (348)
 
 Auto-generated. Do not hand-edit.
 
@@ -11,12 +11,12 @@ Auto-generated. Do not hand-edit.
 | [onsemi](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) | Mask Design Automation Intern | Allen, TX | 2026-12-15 | 0 |
 | [RFA Engineering](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) | Software Engineer Intern | Dubuque, IA | 2026-12-15 | 0 |
 | [Renesas Electronics](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530) | Embedded Electronics Intern | Bourne End, UK | 2026-12-15 | 0 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) | Test Automation Engineer Intern | Louisville, CO | 2026-12-15 | 0 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/084601DB2C/apply) | Quantum Physicist Intern | Madison, WI | 2026-12-15 | 0 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) | QGG Intern | Louisville, KY | 2026-12-15 | 0 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply) | Embedded Systems Intern - Distributed Online Decoders | Madison, WI, Chicago, IL, Louisville, CO | 2026-12-15 | 0 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply) | Embedded Systems Intern - Hardware Acceleration for QEC | Madison, WI, Chicago, IL, Louisville, CO | 2026-12-15 | 0 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/08C5925B21/apply) | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL, Louisville, CO | 2026-12-15 | 0 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) | Test Automation Engineer Intern | Louisville, CO | 2026-12-15 | 1 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/084601DB2C/apply) | Quantum Physicist Intern | Madison, WI | 2026-12-15 | 1 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) | QGG Intern | Louisville, KY | 2026-12-15 | 1 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply) | Embedded Systems Intern - Distributed Online Decoders | Madison, WI, Chicago, IL, Louisville, CO | 2026-12-15 | 1 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply) | Embedded Systems Intern - Hardware Acceleration for QEC | Madison, WI, Chicago, IL, Louisville, CO | 2026-12-15 | 1 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/08C5925B21/apply) | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL, Louisville, CO | 2026-12-15 | 1 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422) | Switch Architecture Intern | Santa Clara, CA | 2026-12-15 | 1 |
 | [Skydio](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) | Camera Systems Engineering Intern | San Mateo, CA | 2026-12-15 | 1 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557138196) | Research Intern - Data Accelerator Pathfinding | Hillsboro, OR, Mountain View, CA, United States | 2026-12-14 | 1 |
@@ -110,7 +110,6 @@ Auto-generated. Do not hand-edit.
 | [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) | Physical Design Engineer Intern | Austin, TX, San Jose, CA | 2026-11-25 | 20 |
 | [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) | Post-Silicon Validation Engineer Intern | Austin, TX, San Jose, CA | 2026-11-25 | 20 |
 | [Apex](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3/application?embed=true) | Flight Software Engineer Intern | LA | 2026-11-25 | 21 |
-| [CHAOS Industries](https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007) | Hardware Systems Engineer Intern | El Segundo, CA | 2026-11-24 | 21 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5493962008) | Design Verification Intern | Boston, MA | 2026-11-24 | 21 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5474684008) | Design Verification Intern | Mountain View, CA | 2026-11-24 | 21 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) | Firmware Engineer Intern - Advanced Development | Needham, MA | 2026-11-24 | 22 |
@@ -157,8 +156,8 @@ Auto-generated. Do not hand-edit.
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5473774008) | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-11 | 34 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5473749008) | Analog Engineering Intern | Mountain View, CA | 2026-11-11 | 34 |
 | [MSA Safety](https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us) | Electrical Engineering Technology Intern Co-op | Cranberry Township, PA | 2026-11-11 | 34 |
-| [HiArc](https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123) | Software Engineering Intern | Merrimack, NH | 2026-11-11 | 34 |
-| [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704569006) | Embedded Software Developer – Network/Payload Intern | SF | 2026-11-11 | 34 |
+| [HiArc](https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123) | Software Engineering Intern | Merrimack, NH | 2026-11-11 | 35 |
+| [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704569006) | Embedded Software Developer – Network/Payload Intern | SF | 2026-11-11 | 35 |
 | [Roche](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) | Systems & Hardware Development Intern | Tucson, AZ | 2026-11-11 | 35 |
 | [Shield AI](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true) | Component Engineer Co-op | Seattle, WA | 2026-11-11 | 35 |
 | [Hitachi](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Component-Engineering_R0149585) | Component Engineering Intern | Pittsburgh, PA | 2026-11-11 | 35 |
@@ -264,7 +263,7 @@ Auto-generated. Do not hand-edit.
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525) | Data Center Silicon Hardware Engineering Intern Co-op - BS | Toronto, ON, Canada, Ottawa, ON, Canada | 2026-09-24 | 83 |
 | [Semtech](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620) | Digital IC Design Intern | Ottawa, ON, Canada | 2026-09-24 | 83 |
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446721229661) | Firmware Development Intern - PAL | Markham, ON, Canada | 2026-09-23 | 83 |
-| [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704784006) | Electrical Engineer Intern | SF | 2026-09-23 | 83 |
+| [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704784006) | Electrical Engineer Intern | SF | 2026-09-23 | 84 |
 | [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704598006) | Flight Software Intern - Summer 2027 | SF | 2026-09-23 | 84 |
 | [Two Sigma](https://twosigma.avature.net/careers/JobDetail/14289) | Hardware Engineering Intern | NYC | 2026-09-22 | 84 |
 | [Skyworks](https://careers.skyworksinc.com/job/Cedar-Rapids-Analog-IC-Design-Co-Op-(SummerFall-2027)-IA-52411/1432667400/?ats=successfactors) | Analog IC Design Co-op | Cedar Rapids, IA | 2026-09-22 | 84 |
@@ -297,7 +296,7 @@ Auto-generated. Do not hand-edit.
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174) | PhD Research Intern - Circuits | Santa Clara, CA, Durham, NC | 2026-09-13 | 94 |
 | [Emerson Electric](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010801) | Hardware Design Engineer Intern | Round Rock, TX | 2026-09-11 | 95 |
 | [Western Digital](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) | Channel Integration Engineer Co-op | Rochester, MN | 2026-09-11 | 95 |
-| [Garmin](https://careers.garmin.com/jobs/20135?icims=1) | Software Engineer Intern | Tulsa, OK | 2026-09-11 | 95 |
+| [Garmin](https://careers.garmin.com/jobs/20135?icims=1) | Software Engineer Intern | Tulsa, OK | 2026-09-11 | 96 |
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/949feb1b-c60f-43c5-94de-7dd9cd70ba4a/application?embed=true) | Hardware Engineer Intern | SF | 2026-09-11 | 96 |
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/d7da851b-55c2-45d4-bf8b-aa879282f25c/application?embed=true) | Sensor Systems Engineer Intern | SF | 2026-09-10 | 96 |
 | [Garmin](https://careers.garmin.com/jobs/20131?icims=1) | Software Engineer Intern | Cary, NC | 2026-09-10 | 96 |
@@ -345,7 +344,7 @@ Auto-generated. Do not hand-edit.
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Design-for-Test--DFT-_JR2023487-1) | Hardware Design for Test Intern - DFT | Santa Clara, CA | 2026-08-19 | 119 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502) | Mixed Signal Design Intern | Santa Clara, CA | 2026-08-19 | 119 |
 | [Skyworks](https://careers.skyworksinc.com/job/Austin-Analog-Design-Intern-TX-78702/1420551800/?ats=successfactors) | Analog Design Intern | United States | 2026-08-18 | 119 |
-| [Freeform](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003) | Software Engineer Intern - Summer 2027 | LA | 2026-08-15 | 122 |
+| [Freeform](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003) | Software Engineer Intern - Summer 2027 | LA | 2026-08-15 | 123 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024) | Test Engineer Intern | Delaware, OH | 2026-08-10 | 127 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813) | Thermal Engineer Intern - Summer 2027 | Westerville, OH | 2026-08-10 | 127 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7670332179383699717/detail) | ASIC Design Engineer Intern - Video Silicon IP | San Jose, CA | 2026-08-06 | 132 |
