@@ -1,4 +1,4 @@
-# Software Engineering (1277)
+# Software Engineering (1278)
 
 [← back to index](../README.md)
 
@@ -169,7 +169,6 @@
 | [ByteDance](https://jobs.bytedance.com/en/position/7714139341548554501/detail) | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA | N/A | 2026-12-08 | 9 | simplify-2026 |
 | [Woven](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587/apply) | Software Engineer Intern - Data Search | London, UK | N/A | 2026-12-08 | 9 | simplify-2026 |
 | [Smartsheet](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) | Software Engineering Intern - Vsactual | Bellevue, WA | Summer 2027 | 2026-12-08 | 9 | simplify-2026 |
-| [GEICO](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) | TDP Software and AI Intern | Palo Alto, CA, NYC, Bethesda, MD | Summer 2027 | 2026-12-08 | 9 | simplify-2026 |
 | [University of Nevada, Reno](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) | Junior Web Developer Intern - Student Worker | Reno, NV | N/A | 2026-12-08 | 9 | simplify-2026 |
 | [Kentucky Farm Bureau](https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false) | Application Programmer Analyst Intern | Louisville, KY | Summer 2027 | 2026-12-08 | 9 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [The American Housing Corporation](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true) | Software Engineering Intern | Austin, TX | Summer 2027 | 2026-12-08 | 9 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -394,8 +393,10 @@
 | [AVEVA](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084) | Software Developer Intern | Cambridge, UK | Summer 2027 | 2026-11-17 | 30 | simplify-2026 |
 | [Unum Group](http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795) | IT Intern | Chattanooga, TN, Columbia, SC, Portland, ME | Summer 2027 | 2026-11-17 | 30 | simplify-2026 |
 | [McKesson](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549) | CMM Technology Intern | Columbus, OH | Summer 2027 | 2026-11-17 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) | Software Engineer Intern - Integration Services | Quincy, MA | Winter 2027, Summer 2027 | 2026-11-17 | 30 | simplify-2026 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236) | Software Engineer Intern | Quincy, MA | Winter 2027, Summer 2027 | 2026-11-17 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) | Software Engineer Intern - Jan - June 2027 | Quincy, MA | N/A | 2026-11-17 | 30 | simplify-2026 |
+| [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) | Full Stack Development Intern | Quincy, MA | N/A | 2026-11-17 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) | AI Infrastructure Engineer Intern | Santa Clara, CA | Summer 2027 | 2026-11-17 | 30 | simplify-2026 |
 | [T.D. Williamson](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) | Software Engineer Intern | Tulsa, OK | Summer 2027 | 2026-11-17 | 30 | simplify-2026 |
 | [Lumentum](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729) | SW Developer Support Intern - Program Management Office | San Jose, CA | N/A | 2026-11-17 | 30 | simplify-2026 |
