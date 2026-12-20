@@ -4,6 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [iA Financial Group](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | Investment Data Management and Governance Analyst Student Intern | Montreal, QC, Canada, Québec City, QC, Canada | N/A | 2026-12-20 | 0 | simplify-2026 |
 | [Tesla](https://www.tesla.com/careers/search/job/293527) | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Summer 2027 | 2026-12-19 | 1 | simplify-2026 |
 | [Revolution Medicines](https://www.revmed.com/careers-list/?gh_jid=8238215003) | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Summer 2027 | 2026-12-19 | 1 | simplify-2026 |
 | [Redwood Research](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) | Empirical Research Intern | Berkeley, CA | N/A | 2026-12-19 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -1891,4 +1892,3 @@
 | [TikTok](https://lifeattiktok.com/search/7633670871815670069) | Applied Scientist Intern - Multiple Teams | San Jose, CA | Summer 2027 | 2026-04-29 | 235 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7633668061979543813) | Research Scientist Intern - Nextgen LLM | San Jose, CA | Summer 2027 | 2026-04-29 | 235 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | N/A | 2026-04-28 | 236 | simplify-2026 |
-| [Stifel](https://stifel.jibeapply.com/jobs/9137?icims=1) | Data Analyst Intern | St. Louis, MO | Summer 2026 | 2026-04-24 | 240 | simplify-2026, vanshb03-2026, vanshb03-2027 |
