@@ -1,15 +1,22 @@
-# Other (2141)
+# Other (2147)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Sandia National Laboratories](https://go.vansh.nyc/26B) | Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite | Albuquerque, NM |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens Digital Industries Software](https://go.vansh.nyc/26v) | Strategic Student Program Software Development Intern | Mason, OH |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens Digital Industries Software](https://go.vansh.nyc/26w) | Strategic Student Program Software Engineering Intern | Costa Mesa, CA |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens Digital Industries Software](https://go.vansh.nyc/26x) | Strategic Student Program AI Software Development Intern | Mason, OH |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens Digital Industries Software](https://go.vansh.nyc/26y) | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens Digital Industries Software](https://go.vansh.nyc/26z) | Strategic Student Program Software Development Intern | Maryland Heights, MO |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [AbbVie](https://go.vansh.nyc/26u) | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL |  | 2026-12-20 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Saint-Gobain](https://go.vansh.nyc/26p) | Manufacturing Data & Business Intelligence Intern | New York, NY |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26o) | Project and Data Analytics Intern | Chicago, IL |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26n) | Safety Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26m) | Safety Computer Asset/Data Analysis Intern | Chicago, IL |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
-| [SPX Technologies](https://go.vansh.nyc/26t) | IT Intern | United States |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
-| [Indiana Department of Correction](https://go.vansh.nyc/26s) | Governor's Intern, Office of Data and Analytics | United States |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
+| [SPX Technologies](https://go.vansh.nyc/26t) | IT Intern | Brentwood, MO |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Indiana Department of Correction](https://go.vansh.nyc/26s) | Governor's Intern, Office of Data and Analytics | Indianapolis, IN |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26l) | Transit Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26r) | Transportation Planning Analytics Intern | Chicago, IL |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Spectrum Brands](https://go.vansh.nyc/26k) | AI & Automation Development Intern | United States |  | 2026-12-19 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -69,6 +76,7 @@
 | [Prophet](https://go.vansh.nyc/244) | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | 2026-12-17 | 4 | vanshb03-2026, vanshb03-2027 |
 | [IGM Financial](https://go.vansh.nyc/253) | AI Intern | Canada |  | 2026-12-17 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Schonfeld](https://go.vansh.nyc/23W) | Software Engineering Intern | Greenwich, CT |  | 2026-12-17 | 4 | vanshb03-2026, vanshb03-2027 |
+| [Lockheed Martin](https://go.vansh.nyc/26C) | College Student Technical Intern | Manassas, VA |  | 2026-12-17 | 4 | vanshb03-2026, vanshb03-2027 |
 | [TechInsights](https://go.vansh.nyc/23T) | Junior Data Analyst Co-op | Ottawa, Canada |  | 2026-12-17 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Mercedes-Benz in the UK](https://go.vansh.nyc/24J) | Software Developer Intern | San Jose, CA |  | 2026-12-17 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/25k) | Software Engineer Intern, Cyber | Hanover, MD |  | 2026-12-17 | 4 | vanshb03-2026, vanshb03-2027 |
@@ -211,7 +219,6 @@
 | [United Imaging](https://go.vansh.nyc/1Zg) | AI Engineer Intern | Bellevue, WA |  | 2026-12-13 | 8 | vanshb03-2026, vanshb03-2027 |
 | [CarMax](https://go.vansh.nyc/1Zc) | Technology Intern, Auto Finance | Atlanta, GA |  | 2026-12-13 | 8 | vanshb03-2026, vanshb03-2027 |
 | [CarMax](https://go.vansh.nyc/1Z1) | Technology Intern, Auto Finance Credit | Richmond, VA |  | 2026-12-13 | 8 | vanshb03-2026, vanshb03-2027 |
-| [Vizo Financial Corporate Credit Union](https://go.vansh.nyc/1Zt) | Software Development Intern | Middletown, PA, Remote, United States |  | 2026-12-12 | 9 | vanshb03-2026, vanshb03-2027 |
 | [Passive Logic](https://go.vansh.nyc/1Zs) | Embedded System Engineer Intern, Wireless Product | Holladay, UT |  | 2026-12-12 | 9 | vanshb03-2026, vanshb03-2027 |
 | [Medical Associates](https://go.vansh.nyc/1Zr) | IT Cybersecurity Intern | Dubuque, IA |  | 2026-12-12 | 9 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1YU) | Security Analyst Intern | Victoria, Canada |  | 2026-12-12 | 9 | vanshb03-2026, vanshb03-2027 |
@@ -1859,7 +1866,6 @@
 | [Vanguard](https://go.vansh.nyc/1nL) | IT Intern, Application Development | Charlotte, NC |  | 2026-10-02 | 80 | vanshb03-2026, vanshb03-2027 |
 | [Marvell](https://go.vansh.nyc/Ej) | Firmware Engineer Intern | Ottawa, Canada |  | 2026-10-02 | 80 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/g0) | Software Development Engineer Intern, Embedded Systems | Seattle, WA |  | 2026-10-02 | 80 | vanshb03-2026, vanshb03-2027 |
-| [Stripe](https://go.vansh.nyc/1nJ) | Data Analyst Intern | Toronto, Canada |  | 2026-10-01 | 81 | vanshb03-2026, vanshb03-2027 |
 | [Bedrock Robotics](https://go.vansh.nyc/1Qn) | Product Intern | San Francisco, CA |  | 2026-10-01 | 81 | vanshb03-2026, vanshb03-2027 |
 | [Hudson River Trading](https://go.vansh.nyc/QI) | FPGA Verification and Developer Intern | New York, NY |  | 2026-10-01 | 81 | vanshb03-2026, vanshb03-2027 |
 | [Varda Space Industries](https://go.vansh.nyc/1nI) | Flight Software Intern | El Segundo, CA |  | 2026-10-01 | 81 | vanshb03-2026, vanshb03-2027 |
