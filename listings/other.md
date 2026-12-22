@@ -8,6 +8,7 @@
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27k) | Production Digitalization Intern, Data/Computer Science | Woodruff, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27i) | Software Engineer Co-op, Data/AI | Greenville, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/27h) | Foundation Models Intern, AI/ML | Sunnyvale, CA |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Kodiak Robotics](https://go.vansh.nyc/27p) | Software Intern | Mountain View, CA |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [BEUMER Group](https://go.vansh.nyc/27o) | AI Development Intern | Somerset, NJ |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Boise Cascade](https://go.vansh.nyc/275) | Data Integration Intern | Boise, ID |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Echo Neurotechnologies](https://go.vansh.nyc/27b) | Machine Learning Intern | San Francisco, CA |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -322,7 +323,6 @@
 | [Hypercubic](https://go.vansh.nyc/1Wd) | Founding Software Engineer Intern, Backend | San Francisco, CA |  | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Lanteris Space](https://go.vansh.nyc/1Wa) | Flight Software Intern, Integrated Computer Unit (ICU) | Palo Alto, CA |  | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Lanteris Space](https://go.vansh.nyc/1Wb) | Flight Software Engineering Intern | Palo Alto, CA |  | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
-| [Post Holdings](https://go.vansh.nyc/1Xl) | SAP Programming/ABAP Intern | Hopkins, MN |  | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Bayesian Health](https://go.vansh.nyc/1W6) | Data Science Intern | Remote, United States |  | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Iridium](https://go.vansh.nyc/1W4) | Data Engineering Intern | Chandler, AZ |  | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Zotec Partners](https://go.vansh.nyc/1W2) | Information Security Intern | Carmel, IN |  | 2026-12-09 | 13 | vanshb03-2026, vanshb03-2027 |
