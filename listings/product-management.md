@@ -4,6 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [INNIO](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Product Management Intern | Waukesha, WI | Summer 2027 | 2026-12-23 | 0 | simplify-2026 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Product Development Intern | Needham, MA | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
 | [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
@@ -64,7 +65,6 @@
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Product Management Intern | Massachusetts | Summer 2027 | 2026-12-01 | 22 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern | Raleigh, NC | Spring 2027 | 2026-12-01 | 22 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) | Product Management Intern | Richardson, TX | N/A | 2026-12-01 | 22 | simplify-2026 |
-| [Robert Bosch Venture Capital](https://jobs.smartrecruiters.com/BoschGroup/744000164273439) | Product Management Intern | Worcester, UK | Summer 2027 | 2026-11-30 | 23 | simplify-2026 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | 2026-11-30 | 23 | simplify-2026 |
 | [Intercept](https://intercept.bamboohr.com/careers/48/) | Product Co-op | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 26 | simplify-2026 |
 | [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) | Product Associate Co-op Intern | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 26 | simplify-2026 |
