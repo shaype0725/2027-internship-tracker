@@ -1,5 +1,361 @@
 [
   {
+    "date_updated": 1798200471,
+    "url": "https://go.vansh.nyc/29f",
+    "locations": [
+      "Kitchener, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Co-operators",
+    "title": "Full-Stack Developer Co-op",
+    "source": "vanshb03",
+    "id": "0c733755-fe0d-40c1-957a-7a6dd39e1929",
+    "date_posted": 1798196309,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Kent Worldwide",
+    "id": "06ab921c-1662-4672-aa47-bf1adc41bbeb",
+    "title": "Marketing Analyst Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798197661,
+    "date_posted": 1798197597,
+    "url": "https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71",
+    "locations": [
+      "Muscatine, IA"
+    ],
+    "company_url": "https://simplify.jobs/c/Kent-Worldwide",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Township of Springwater",
+    "id": "a8cbcefd-b8b3-4300-8de8-cfffbbfec180",
+    "title": "Student \u2013 Information Technology/GIS Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798197566,
+    "date_posted": 1798197469,
+    "url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+    "locations": [
+      "Minesing, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Township-Of-Springwater",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Stanford University",
+    "id": "43963e01-f669-4a39-8109-3d5821e0cebf",
+    "title": "Research in Energy of Computing in AI & Scientific Applications Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798197521,
+    "date_posted": 1798197389,
+    "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Stanford-University",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Stanford University",
+    "id": "f3ececea-8566-4fd8-b5bd-20f21c668973",
+    "title": "Cryogenic Electronics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798197516,
+    "date_posted": 1798197388,
+    "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201974",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Stanford-University",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Co-operators",
+    "id": "0a589856-9fe1-4c54-9987-6bdeffceebe3",
+    "title": "Full-Stack Developer Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798196438,
+    "date_posted": 1798196309,
+    "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+    "locations": [
+      "Kitchener, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Co-Operators",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Metropolitan Family Services",
+    "id": "c8cc6bd8-f9fa-49ed-8329-99ba3685528f",
+    "title": "Business Intelligence Intern - Information Systems Department",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798196413,
+    "date_posted": 1798196223,
+    "url": "https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/Metropolitan-Family-Services",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Institute of Nuclear Power Operations",
+    "id": "15383c96-9cce-4291-8fc0-1b8b4ff2e046",
+    "title": "Programmer Analyst Co-op - Application Services, Fall 2026",
+    "active": true,
+    "terms": [
+      "Fall 2026"
+    ],
+    "date_updated": 1798193930,
+    "date_posted": 1798193743,
+    "url": "https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Institute-Of-Nuclear-Power-Operations",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798186209,
+    "url": "https://go.vansh.nyc/29d",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Phlux Technologies",
+    "title": "Software Engineer Co-op",
+    "source": "vanshb03",
+    "id": "70205b2a-93bb-401e-9e24-ed63353b5f5f",
+    "date_posted": 1798156800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798182803,
+    "url": "https://go.vansh.nyc/1X5",
+    "locations": [
+      "Idaho Falls, ID"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Idaho National Laboratory",
+    "title": "Large Language Models (LLM) Testing and Analysis Intern",
+    "source": "vanshb03",
+    "id": "88c8c890-40f4-4bf1-ae75-b6726ab1676c",
+    "date_posted": 1796860800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Boise Cascade",
+    "id": "382c1d7e-9dff-42e8-ad1e-6ad82f23a391",
+    "title": "Data Integration Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798168323,
+    "date_posted": 1798168256,
+    "url": "https://recruiting2.ultipro.com/BOI1001BOIS/JobBoard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/OpportunityDetail?opportunityId=d89b2c0c-72f1-4514-be38-7811b328abad",
+    "locations": [
+      "Boise, ID"
+    ],
+    "company_url": "https://simplify.jobs/c/Boise-Cascade",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Grande Cheese Company",
+    "id": "89c3ba5b-5207-46cc-a161-69b394346277",
+    "title": "Sales Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798167798,
+    "date_posted": 1798167748,
+    "url": "https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf",
+    "locations": [
+      "Fond du Lac, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Grande-Cheese-Company",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Airborne Maintenance and Engineering Services",
+    "id": "a21ef6ca-cf2b-4e1e-839f-356225aecd9e",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798165850,
+    "date_posted": 1798165805,
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1",
+    "locations": [
+      "Wilmington, OH"
+    ],
+    "company_url": "https://simplify.jobs/c/Airborne-Maintenance-And-Engineering-Services",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "American Trim",
+    "id": "fccdc489-237c-452f-8e3a-9a578237801b",
+    "title": "Artificial Intelligence Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798164468,
+    "date_posted": 1798164248,
+    "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+    "locations": [
+      "Sidney, OH"
+    ],
+    "company_url": "https://simplify.jobs/c/American-Trim",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Primordiant",
@@ -886,7 +1242,7 @@
     "company_name": "GSMA",
     "id": "6e22fce7-1aab-443d-bd28-3843b4941234",
     "title": "Research Associate Intern - 6G & AI Systems",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2027"
     ],
@@ -3703,7 +4059,7 @@
     "company_name": "Tencent",
     "id": "2a67fd79-f2d6-4631-b700-19f70e2cba65",
     "title": "Researcher Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -4560,7 +4916,7 @@
     "company_name": "Tapestry",
     "id": "2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264",
     "title": "Software Engineer Intern - Backend",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -4711,7 +5067,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -8042,27 +8400,6 @@
     ],
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1797896444,
-    "url": "https://go.vansh.nyc/275",
-    "locations": [
-      "Boise, ID"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Boise Cascade",
-    "title": "Data Integration Intern",
-    "source": "vanshb03",
-    "id": "7121efd2-e0b1-41f4-8e28-c02b91948bec",
-    "date_posted": 1797896325,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -22775,7 +23112,7 @@
     "company_name": "Synopsys",
     "id": "2b25bc66-c236-4ad6-a4aa-04f781a6f467",
     "title": "R&D Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -22910,7 +23247,7 @@
     "company_name": "PHI Air Medical",
     "id": "9bb00230-34b2-4a7d-b9d2-c3d2869f9acf",
     "title": "Safety (HSEQ) Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -36511,7 +36848,7 @@
     "company_name": "Genentech",
     "id": "7ee921d4-57c2-44ad-9152-153deb87be4f",
     "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -36590,7 +36927,7 @@
     "company_name": "Synopsys",
     "id": "ba037060-528f-49ff-b5b3-2f36539debf0",
     "title": "GPU-Accelerated Design Analysis & Verification Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -36620,7 +36957,7 @@
     "company_name": "Genentech",
     "id": "214222ff-581f-44ba-8323-5a2d73613413",
     "title": "2027 Summer Intern - AIBT",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -37660,7 +37997,7 @@
     "company_name": "Genentech",
     "id": "c98b1162-e77b-4cbf-8b5a-7011f5d17a9c",
     "title": "Scientific Reasoning & Agents Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027",
       "Fall 2027"
@@ -39715,7 +40052,7 @@
     "company_name": "Galaxy",
     "id": "7ba8ff92-5409-41f6-8b7a-44cd58d1720d",
     "title": "Risk Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -39816,7 +40153,9 @@
       "Associate's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -41742,27 +42081,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796933404,
-    "url": "https://go.vansh.nyc/1X5",
-    "locations": [
-      "Idaho Falls, ID"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Idaho National Laboratory",
-    "title": "Large Language Models (LLM) Testing and Analysis Intern",
-    "source": "vanshb03",
-    "id": "88c8c890-40f4-4bf1-ae75-b6726ab1676c",
-    "date_posted": 1796860800,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -46347,6 +46665,32 @@
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "TikTok",
+    "id": "810e50c9-00ba-458d-bdb0-89ae72adc9f9",
+    "title": "Research Scientist Intern - TikTok Recommendation, Nextgen LLM",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796810942,
+    "date_posted": 1781503904,
+    "url": "https://lifeattiktok.com/search/7633668061979543813",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "TikTok",
     "id": "74c89fde-4677-4b10-b706-43f45065e8e4",
     "title": "Research Scientist Intern - LLM Applications",
     "active": true,
@@ -47222,7 +47566,7 @@
     "company_name": "Synopsys",
     "id": "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
     "title": "DME Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -57778,7 +58122,7 @@
     "company_name": "ASML",
     "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
     "title": "Repair and Reuse Database Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -68261,7 +68605,7 @@
     "company_name": "Vanguard",
     "id": "13c471f4-24cc-4666-8451-9e52a30263c1",
     "title": "Investment Management Fintech Strategies Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -122759,7 +123103,7 @@
     "company_name": "TikTok",
     "id": "0a8f361d-eac9-4e93-9219-0611e828cf85",
     "title": "Machine Learning Scientist Intern - Local Services",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -123921,7 +124265,7 @@
     "company_name": "TikTok",
     "id": "98dc807a-1c66-4aa7-be8a-e92415806904",
     "title": "Research Scientist Intern - Content Ecology - Local Services",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -349452,32 +349796,6 @@
   {
     "source": "Simplify",
     "category": "AI/ML/Data",
-    "company_name": "TikTok",
-    "id": "03b14945-e476-4afb-92ea-e05ca0993e9a",
-    "title": "Applied Scientist Intern - Multiple Teams",
-    "active": true,
-    "terms": [
-      "Summer 2027"
-    ],
-    "date_updated": 1788459682,
-    "date_posted": 1777425028,
-    "url": "https://lifeattiktok.com/search/7633670871815670069",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/TikTok",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
     "company_name": "ByteDance",
     "id": "1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
     "title": "AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program",
@@ -384442,7 +384760,7 @@
     "company_name": "TikTok",
     "id": "9461eef2-85ff-4810-8147-6cf294000c7d",
     "title": "Product Manager Intern - Pgc",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -384521,7 +384839,7 @@
     "company_name": "TikTok",
     "id": "4890aa3f-9b23-4f72-8e21-fa891322a004",
     "title": "Product Manager Intern - Pgc",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -404645,7 +404963,7 @@
     "company_name": "Crowe",
     "id": "8876789e-be2c-4a8f-9478-572e3f0085cb",
     "title": "AI Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -416956,7 +417274,7 @@
     "company_name": "TikTok",
     "id": "ac3e3883-21b0-4ad1-8011-bf5060c01aab",
     "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -417114,7 +417432,7 @@
     "company_name": "TikTok",
     "id": "a355430e-bb97-47ee-9229-434cec3e3a6c",
     "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -417408,7 +417726,7 @@
     "company_name": "TikTok",
     "id": "0fb5cd0a-2141-450b-b5c0-d7a1d71036dd",
     "title": "Data Science Intern - TikTok Live",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -417542,7 +417860,7 @@
     "company_name": "TikTok",
     "id": "04eb8758-e0be-4ae4-aca7-40e1626d3e24",
     "title": "Backend Software Engineer Intern - Product Infrastructure",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -421338,7 +421656,7 @@
     "company_name": "TikTok",
     "id": "7488c664-80c5-4270-8dba-8eeb45c1397a",
     "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -421391,7 +421709,7 @@
     "company_name": "TikTok",
     "id": "06c11bb5-43c4-40be-8e95-f79d8f4b6ee6",
     "title": "Backend Software Engineer Intern - Innovative Growth",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -421418,7 +421736,7 @@
     "company_name": "TikTok",
     "id": "2e35f7c5-6439-4055-8645-1f6e1035fcd6",
     "title": "Backend Software Engineer Intern - Digital Content Center",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -421445,7 +421763,7 @@
     "company_name": "TikTok",
     "id": "c03b7a2c-d1b6-4e44-bfc8-e638eeb45dac",
     "title": "Software Engineer Intern - Social Friending",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -421473,7 +421791,7 @@
     "company_name": "TikTok",
     "id": "df848f9e-ca3e-4ea9-ac5c-e1e9596730ba",
     "title": "Machine Learning Scientist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -421552,7 +421870,7 @@
     "company_name": "TikTok",
     "id": "8f05dd2f-befa-4ddd-8488-134b03cc716d",
     "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -421632,7 +421950,7 @@
     "company_name": "TikTok",
     "id": "21843187-b30d-4873-8247-27a9a3d7b05d",
     "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -497300,33 +497618,6 @@
   },
   {
     "source": "Simplify",
-    "category": "Product",
-    "company_name": "Fireworks AI",
-    "id": "6460dfb3-ab86-4757-b345-032cebc6e1a8",
-    "title": "Associate Product Manager",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1778707621,
-    "date_posted": 1777443286,
-    "url": "https://job-boards.greenhouse.io/fireworksai/jobs/4235059009",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Fireworks-AI",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
     "category": "Software",
     "company_name": "AES",
     "id": "71fb490d-c790-4b95-b8eb-fd2a362fe5ed",
@@ -513758,269 +514049,6 @@
     "degrees": [
       "Bachelor's",
       "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "RTX",
-    "id": "d94c2b42-76f8-4265-879f-d90ca8557a75",
-    "title": "Raytheon Part Time Co-op-Java Software Engineer",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777443361,
-    "date_posted": 1777442854,
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PA-STATE-COLLEGE-5A--302-Science-Park-Rd--BLDG-5A/XMLNAME-2026-Raytheon-Part-Time-Co-op-Java-Software-Engineer--Remote-_01841272",
-    "locations": [
-      "State College, PA"
-    ],
-    "company_url": "https://simplify.jobs/c/RTX",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Philips",
-    "id": "4d9c094c-9f82-4e66-9dc0-411a3b1442ba",
-    "title": "Hardware Engineer Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777443354,
-    "date_posted": 1777442972,
-    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern--Hardware-Engineer--Electrical-_580281",
-    "locations": [
-      "Bothell, WA"
-    ],
-    "company_url": "https://simplify.jobs/c/Philips",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Rakuten Advertising",
-    "id": "e9520654-7d2d-4da2-bbd2-153e088e9b7a",
-    "title": "Data Science Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777443203,
-    "date_posted": 1777442835,
-    "url": "https://rakuten.wd1.myworkdayjobs.com/RakutenAdvertising/job/San-Francisco-California/Intern---Data-Science_1031656",
-    "locations": [
-      "SF"
-    ],
-    "company_url": "https://simplify.jobs/c/Rakuten-Advertising",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Remedy Scientific",
-    "id": "1a5dbd12-01c4-459d-b489-dcbab5a3b0f8",
-    "title": "Software Engineering Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777442941,
-    "date_posted": 1777442901,
-    "url": "https://jobs.ashbyhq.com/Remedy%20Scientific/2e74c46f-cc91-487d-858d-62664f801efc/application",
-    "locations": [
-      "Oakland, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Remedy-Scientific",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Product",
-    "company_name": "Bright Machines",
-    "id": "88723414-ed37-4e45-abcc-d3b6aa47b901",
-    "title": "Product Management Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777442761,
-    "date_posted": 1777442692,
-    "url": "https://jobs.lever.co/brightmachines/bf424506-0036-40cf-b5c5-82bdfcd0b513/apply",
-    "locations": [
-      "SF"
-    ],
-    "company_url": "https://simplify.jobs/c/Bright-Machines",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "MBA"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "BillionToOne",
-    "id": "d84848fc-5026-4538-8208-0efa9e792033",
-    "title": "Data Science and AI Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777425661,
-    "date_posted": 1777425659,
-    "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4689943005",
-    "locations": [
-      "Menlo Park, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/BillionToOne",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Microsoft",
-    "id": "7f238859-8139-4be8-9ac9-3ed625f7d504",
-    "title": "Research Intern - Socio-Technical Workflow Analysis",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777425165,
-    "date_posted": 1777424825,
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556862680",
-    "locations": [
-      "Cambridge, MA",
-      "Redmond, WA"
-    ],
-    "company_url": "https://simplify.jobs/c/Microsoft",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "TikTok",
-    "id": "810e50c9-00ba-458d-bdb0-89ae72adc9f9",
-    "title": "Research Scientist Intern - Nextgen LLM",
-    "active": true,
-    "terms": [
-      "Summer 2027"
-    ],
-    "date_updated": 1777425121,
-    "date_posted": 1777425028,
-    "url": "https://lifeattiktok.com/search/7633668061979543813",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/TikTok",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Salesforce",
-    "id": "5ee547d7-015b-4384-a92f-3442f2d34bef",
-    "title": "Intern - AI & Data Science Analyst",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777425074,
-    "date_posted": 1777424701,
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2026-Intern---AI---Data-Science-Analyst_JR340354-1",
-    "locations": [
-      "SF"
-    ],
-    "company_url": "https://simplify.jobs/c/Salesforce",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Cirrus Logic",
-    "id": "d2dd7be2-3a27-4d64-9018-c6899e6ea4bc",
-    "title": "Co-Op - Design Verification Engineer",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777425042,
-    "date_posted": 1777424741,
-    "url": "https://jobs.eu.lever.co/cirrus/44d85e51-10bf-44d7-b0dc-2d177cf6e858/apply",
-    "locations": [
-      "Chandler, AZ"
-    ],
-    "company_url": "https://simplify.jobs/c/Cirrus-Logic",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Master's",
-      "PhD"
     ],
     "_sources": [
       "simplify-2026"
