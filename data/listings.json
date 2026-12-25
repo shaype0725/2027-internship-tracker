@@ -1,5 +1,357 @@
 [
   {
+    "date_updated": 1798224009,
+    "url": "https://go.vansh.nyc/29v",
+    "locations": [
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Nabors",
+    "title": "RigLINE Intern",
+    "source": "vanshb03",
+    "id": "de5145d5-90ed-4a0a-8d1f-3666cd437470",
+    "date_posted": 1794597823,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798224009,
+    "url": "https://go.vansh.nyc/29w",
+    "locations": [
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Nabors",
+    "title": "AI Center of Excellence Intern",
+    "source": "vanshb03",
+    "id": "c617c581-f3b9-475e-8a9f-d127567429a5",
+    "date_posted": 1794953679,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798224009,
+    "url": "https://go.vansh.nyc/29x",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Dalio Family Office",
+    "title": "Data & AI Intern",
+    "source": "vanshb03",
+    "id": "584587d8-34a1-474e-bf5f-2e582dd3d15c",
+    "date_posted": 1798073276,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798224009,
+    "url": "https://go.vansh.nyc/29y",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Trinity",
+    "title": "Information Risk Management Intern",
+    "source": "vanshb03",
+    "id": "180e449f-2c65-4724-bbbb-6c4f82bfad9a",
+    "date_posted": 1798087118,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798224009,
+    "url": "https://go.vansh.nyc/29z",
+    "locations": [
+      "Tonawanda, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Linde",
+    "title": "Generative Artificial Intelligence & Machine Learning Intern",
+    "source": "vanshb03",
+    "id": "9ae72fb7-9d76-4e18-a0af-65d616b9b42e",
+    "date_posted": 1798090532,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798224009,
+    "url": "https://go.vansh.nyc/29A",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "ASICS",
+    "title": "Sales AI and Analytics Intern",
+    "source": "vanshb03",
+    "id": "f90ed01f-ec51-4afb-9987-e7379fa4f6d2",
+    "date_posted": 1798120720,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798216675,
+    "url": "https://go.vansh.nyc/29r",
+    "locations": [
+      "Troy, MI",
+      "Livonia, MI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Siemens",
+    "title": "Software Development Intern, Lifecycle Collaboration Software",
+    "source": "vanshb03",
+    "id": "9871b56a-23d5-4d74-8359-baa2e0f7fc2c",
+    "date_posted": 1798214374,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Siemens",
+    "id": "441a9b87-7735-4f5a-b3c7-16ae78cfb445",
+    "title": "Research Intern - Machine Learning for Power Systems",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798216561,
+    "date_posted": 1798216431,
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+    "locations": [
+      "Remote in USA"
+    ],
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798216506,
+    "url": "https://go.vansh.nyc/29q",
+    "locations": [
+      "Mason, OH"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Siemens",
+    "title": "AI Software Developer Intern, T&I",
+    "source": "vanshb03",
+    "id": "c7df1d25-286a-4b8c-82c6-ea1e1cf80e6f",
+    "date_posted": 1798213621,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Investment Company Institute",
+    "id": "d6cc9acf-c284-4e4b-9e02-1c45ca2c3932",
+    "title": "Software Development & CRM Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798215324,
+    "date_posted": 1798215219,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+    "locations": [
+      "Washington, DC"
+    ],
+    "company_url": "https://simplify.jobs/c/Investment-Company-Institute",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Cornerstone",
+    "id": "d3ac34f0-753d-4bb9-977f-cd336fe82bcf",
+    "title": "AI and Automation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798215302,
+    "date_posted": 1794182400,
+    "url": "https://cornerstonenetwork.wd107.myworkdayjobs.com/cornerstone/job/United-Kingdom-Office-Based/AI-and-Automation-Intern_VN1116-1",
+    "locations": [
+      "United Kingdom"
+    ],
+    "company_url": "https://simplify.jobs/c/Cornerstone-Network",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Siemens",
+    "id": "1ed6161a-ae2a-4f12-91a3-9861c97e8349",
+    "title": "System Simulation and AI-driven Design Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798215166,
+    "date_posted": 1798214998,
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+    "locations": [
+      "Remote in USA",
+      "Princeton, NJ"
+    ],
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Siemens",
+    "id": "7ea3bd3f-fd42-4f03-8d4c-9e675231b4b7",
+    "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798215164,
+    "date_posted": 1798214998,
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+    "locations": [
+      "Remote in USA",
+      "Princeton, NJ"
+    ],
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Great West Casualty Company",
+    "id": "f619c168-45fa-4d3a-9a8a-fe4bb7b94244",
+    "title": "Systems Developer Intern - IT",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798215014,
+    "date_posted": 1798214821,
+    "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106",
+    "locations": [
+      "Iowa",
+      "South Dakota",
+      "Minnesota",
+      "Nebraska",
+      "South Sioux City, NE"
+    ],
+    "company_url": "https://simplify.jobs/c/Great-West-Casualty-Company",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Siemens",
+    "id": "34487443-d46e-47ef-b171-66b3ea56e1a4",
+    "title": "Software Engineer Intern - Strategic Student Program",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798214943,
+    "date_posted": 1798214874,
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531076",
+    "locations": [
+      "Altrincham, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1798214905,
     "url": "https://go.vansh.nyc/29i",
     "locations": [
@@ -16,7 +368,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -36,7 +389,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -56,7 +410,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -77,7 +432,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -98,7 +454,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -118,7 +475,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -138,7 +496,63 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Siemens",
+    "id": "1f6994e4-cfef-43ec-baf8-45318248d228",
+    "title": "Software Developer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798214530,
+    "date_posted": 1798214374,
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Siemens",
+    "id": "b65fb518-d38c-4205-8ed8-0a3098335bd5",
+    "title": "Software Development Intern - Lifecycle Collaboration Software",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798214529,
+    "date_posted": 1798214374,
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+    "locations": [
+      "Troy, MI",
+      "Livonia, MI"
+    ],
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -217,7 +631,8 @@
     "degrees": [],
     "_sources": [
       "simplify-2026",
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1938,7 +2353,8 @@
     "degrees": [],
     "_sources": [
       "simplify-2026",
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -7359,7 +7775,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -35253,7 +35671,7 @@
     "company_name": "Interactive Brokers",
     "id": "6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7",
     "title": "Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -35359,7 +35777,7 @@
     "company_name": "ASRC Federal",
     "id": "82085b93-5be2-47e5-9fb1-ca777476850b",
     "title": "Software Development Intern - Data Applications",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -35435,7 +35853,7 @@
     "company_name": "ASRC Federal",
     "id": "0dd08472-8e6d-40b2-a603-f7ae829b72bd",
     "title": "Super Intelligence Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -35515,7 +35933,7 @@
     "company_name": "Legence",
     "id": "7135478b-7b4d-4917-add7-7092fdbdd059",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -35671,7 +36089,7 @@
     "company_name": "Eclipse Automation",
     "id": "62d10a03-c20e-4bc5-b9b2-fcab9cce9fdd",
     "title": "Hardware Design Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -35695,7 +36113,7 @@
     "company_name": "Eclipse Automation",
     "id": "79fd56c3-6f40-461b-bfc7-d5f9ab05c0e0",
     "title": "Automation Service Solutions Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -35719,7 +36137,7 @@
     "company_name": "Eclipse Automation",
     "id": "3330ab79-c285-4181-946c-e842e906cdfc",
     "title": "Software Design Co-op - Nuclear",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],

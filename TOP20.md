@@ -15,7 +15,7 @@ Ranked by freshness + company tier + role category.
 | 5 | **Tesla** | Cell Engineer Intern - Cell Qualification, Fleet Analysis | Palo Alto, CA | Summer 2027 | 2026-12-22 (3d ago) | [Apply](https://www.tesla.com/careers/search/job/293429) |
 | 6 | **NVIDIA** | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 | 2026-12-22 (3d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
 | 7 | **Waymo** | Machine Learning Intern | Mountain View, CA | Summer 2027 | 2026-12-22 (3d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
-| 8 | **Siemens** | Software Development Intern, LCS | Mason, OH |  | 2026-12-25 (0d ago) | [Apply](https://go.vansh.nyc/29i) |
+| 8 | **Siemens** | Software Development Intern, Lifecycle Collaboration Software | Troy, MI, Livonia, MI |  | 2026-12-25 (0d ago) | [Apply](https://go.vansh.nyc/29r) |
 | 9 | **IBM** | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-25 (0d ago) | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725) |
 | 10 | **Genentech** | Summer Intern - Functional Genomics, Automation | South SF | Summer 2027 | 2026-12-24 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071) |
 | 11 | **ByteDance** | Software Engineer Project Intern, AI Agent Security | San Jose, CA |  | 2026-12-24 (1d ago) | [Apply](https://go.vansh.nyc/28L) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (114d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2026-12-25 16:16 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-25 19:10 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

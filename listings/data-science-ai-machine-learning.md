@@ -1,9 +1,12 @@
-# Data Science, AI & Machine Learning (1951)
+# Data Science, AI & Machine Learning (1954)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) | Research Intern - Machine Learning for Power Systems | Remote in USA | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) | System Simulation and AI-driven Design Engineer Intern | Remote in USA, Princeton, NJ | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA, Princeton, NJ | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [Ipsos](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Research Analyst Co-op - Channel Performance | Toronto, ON, Canada | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [McLaren](https://mclaren.avature.net/careers/JobDetail/59976) | Data Engineering Industrial Placement Intern | Woking, UK | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [Shape Corp](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) | Digital Transformation Engineer Intern | Grand Haven, MI | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
