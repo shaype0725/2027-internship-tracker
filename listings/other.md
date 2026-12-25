@@ -1,9 +1,16 @@
-# Other (2172)
+# Other (2177)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Siemens](https://go.vansh.nyc/29o) | Software Development Intern, EDA | Burlington, MA |  | 2026-12-25 | 0 | vanshb03-2026 |
+| [Siemens](https://go.vansh.nyc/29p) | Physical Design & Product Engineering Intern, EDA | Santa Clara, CA |  | 2026-12-25 | 0 | vanshb03-2026 |
+| [Siemens](https://go.vansh.nyc/29m) | Infrastructure & Security Software Engineer Intern, Electronic Board Systems | Remote, United States |  | 2026-12-25 | 0 | vanshb03-2026 |
+| [Siemens](https://go.vansh.nyc/29l) | Software Development Intern, Simulation and Test Solutions | Remote, United States |  | 2026-12-25 | 0 | vanshb03-2026 |
+| [Siemens](https://go.vansh.nyc/29k) | Software Engineer Intern, Product Engineering Software | Costa Mesa, CA |  | 2026-12-25 | 0 | vanshb03-2026 |
+| [Siemens](https://go.vansh.nyc/29j) | Software Developer Intern, Lifecycle Collaboration Software | Mason, OH |  | 2026-12-25 | 0 | vanshb03-2026 |
+| [Siemens](https://go.vansh.nyc/29i) | Software Development Intern, LCS | Mason, OH |  | 2026-12-25 | 0 | vanshb03-2026 |
 | [Co-operators](https://go.vansh.nyc/29f) | Full-Stack Developer Co-op | Kitchener, Canada |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Phlux Technologies](https://go.vansh.nyc/29d) | Software Engineer Co-op | Pittsburgh, PA |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Evolv Technologies](https://go.vansh.nyc/298) | Applied Scientist Intern, CV & Sensor Fusion | Waltham, MA |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -70,7 +77,6 @@
 | [WPS](https://go.vansh.nyc/27L) | Applications Integration Intern | Boise, ID |  | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Precision Drilling Corporation](https://go.vansh.nyc/27B) | Software Engineering Intern | Nisku, Canada |  | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/26U) | Business & Data Analytics Intern | New York, NY |  | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
-| [Takeda](https://go.vansh.nyc/27u) | Business Excellence Intern | Round Lake, IL |  | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Acima](https://go.vansh.nyc/26J) | Cybersecurity Intern | Plano, TX |  | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Centerfield](https://go.vansh.nyc/26L) | Software Engineer Intern | Los Angeles, CA |  | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Motional](https://go.vansh.nyc/26O) | Engineer Intern, Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA |  | 2026-12-21 | 4 | vanshb03-2026, vanshb03-2027 |
@@ -433,7 +439,6 @@
 | [Internships](https://go.vansh.nyc/1Vi) | Software Development Intern | Indianapolis, IN |  | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [ProArch](https://go.vansh.nyc/1TK) | Cybersecurity Intern, Security Consulting | Rochester, NY |  | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1VL) | Security Analyst Co-op | Andover, MA |  | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
-| [Takeda](https://go.vansh.nyc/1UP) | Process Data Engineer Intern | Lexington, MA |  | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Ally Financial](https://go.vansh.nyc/1UN) | Technology Intern, Software Engineering | Detroit, MI, Charlotte, NC |  | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Cooper Standard](https://go.vansh.nyc/1UH) | AI & Digital Tools Intern, Fluids Product Development | Northville, MI |  | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Bristol Myers Squibb](https://go.vansh.nyc/1UG) | Agentic AI & Enterprise Workflow Automation Intern | Remote, United States, Princeton, NJ |  | 2026-12-07 | 18 | vanshb03-2026, vanshb03-2027 |
