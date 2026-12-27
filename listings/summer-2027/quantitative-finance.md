@@ -4,8 +4,8 @@ Auto-generated. Do not hand-edit.
 
 | Company | Role | Location | Date Posted | Days Old |
 |---|---|---|---|---|
-| [Deloitte](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Analyst Intern - Financial Engineering & Modeling | Toronto, ON, Canada | 2026-12-25 | 1 |
-| [Los Angeles Capital](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30) | Global Trading Intern | LA | 2026-12-25 | 1 |
+| [Deloitte](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Analyst Intern - Financial Engineering & Modeling | Toronto, ON, Canada | 2026-12-25 | 2 |
+| [Los Angeles Capital](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30) | Global Trading Intern | LA | 2026-12-25 | 2 |
 | [TowneBank](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423) | Enterprise Stress Testing Intern | Suffolk, VA | 2026-12-25 | 2 |
 | [Point72](https://boards.greenhouse.io/point72/jobs/8999284002) | Quantitative Researcher Intern | London, UK, Paris, France, Hong Kong | 2026-12-24 | 3 |
 | [Engelhart](https://job-boards.greenhouse.io/engelhart/jobs/8267059) | Quantitative Research Intern | Houston, TX | 2026-12-23 | 4 |
@@ -15,10 +15,10 @@ Auto-generated. Do not hand-edit.
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | 2026-12-21 | 6 |
 | [Burford Capital](https://apply.workable.com/burford-capital/j/620DED398F/apply) | Summer Analyst Intern | NYC | 2026-12-18 | 8 |
 | [Burford Capital](https://apply.workable.com/burford-capital/j/23CB1335AC/apply) | Summer Analyst Intern | London, UK | 2026-12-18 | 8 |
-| [Schonfeld](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Quantitative Research Intern | Greenwich, CT | 2026-12-17 | 9 |
+| [Schonfeld](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Quantitative Research Intern | Greenwich, CT | 2026-12-17 | 10 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) | Summer Markets Data Analyst Intern | Toronto, ON, Canada | 2026-12-16 | 11 |
-| [Investment Company Institute](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) | Statistical Research Intern | Washington, DC | 2026-12-14 | 12 |
-| [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | 2026-12-14 | 12 |
+| [Investment Company Institute](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) | Statistical Research Intern | Washington, DC | 2026-12-14 | 13 |
+| [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | 2026-12-14 | 13 |
 | [Point72](https://boards.greenhouse.io/point72/jobs/8985097002) | Macro Data Analyst Intern | London, UK | 2026-12-14 | 13 |
 | [Mackenzie Investments](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Global Macro Research Analyst Intern | Ontario, Canada | 2026-12-10 | 17 |
 | [Dare](https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor) | Trading Intern | London, UK | 2026-12-09 | 18 |
@@ -31,18 +31,18 @@ Auto-generated. Do not hand-edit.
 | [Dymon Asia Capital](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201) | Quantitative Engineering & Data Internship - Systematic Futures | London, UK, Singapore | 2026-11-30 | 27 |
 | [Dymon Asia Capital](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201) | Quantitative Research Intern - Systematic Futures | London, UK, Singapore | 2026-11-30 | 27 |
 | [Charles Schwab](https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false) | Treasury Modeling Intern | Lone Tree, CO | 2026-11-24 | 33 |
-| [Constellation Energy](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) | Powerfolio Data Analyst Intern | Houston, TX | 2026-11-20 | 36 |
-| [Andersen](https://careers.andersen.com/jobs/8348?icims=1&lang=en-us) | PhD Summer Intern | Remote in USA | 2026-11-18 | 38 |
+| [Constellation Energy](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) | Powerfolio Data Analyst Intern | Houston, TX | 2026-11-20 | 37 |
+| [Andersen](https://careers.andersen.com/jobs/8348?icims=1&lang=en-us) | PhD Summer Intern | Remote in USA | 2026-11-18 | 39 |
 | [All Options](https://alloptions.bamboohr.com/careers/85/) | Graduate Quantitative Trader Intern | Austin, TX | 2026-11-17 | 40 |
 | [Dimensional Fund Advisors](https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Internship-in-Strategy-Research--PhD-_2026-9120) | Strategy Research Intern | Austin, TX | 2026-11-17 | 40 |
 | [Syntax](https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply) | Index Analyst Intern | NYC | 2026-11-14 | 43 |
 | [Susquehanna International Group](https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false) | Quantitative Systematic Trading Intern | Bala Cynwyd, PA | 2026-11-05 | 52 |
 | [Susquehanna International Group](https://careers-sig.icims.com/jobs/10817/job?mobile=true&needsRedirect=false) | Quantitative Research Intern | Bala Cynwyd, PA | 2026-11-05 | 52 |
-| [IMC Trading](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101) | Research Analyst Intern | Chicago, IL | 2026-11-04 | 52 |
+| [IMC Trading](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101) | Research Analyst Intern | Chicago, IL | 2026-11-04 | 53 |
 | [Deutsche Bank](https://db.recsolu.com/external/requisitions/xWQKe37zpsstpmjqs1whHw) | PhD Research Intern | London, UK | 2026-11-03 | 53 |
 | [Amazon](https://amazon.jobs/en/jobs/10590600/phd-economics-intern-finance-macroeconomics-and-forecasting-summer-2027) | PhD Economics Intern - Finance, Macroeconomics, And Forecasting | Seattle, WA, Arlington County, Arlington, VA, NYC, Bellevue, WA | 2026-10-27 | 60 |
-| [Intercontinental Exchange](https://ice.jibeapply.com/jobs/14053?icims=1) | Quantitative Engineer Intern | Atlanta, GA | 2026-10-23 | 64 |
-| [Intercontinental Exchange](https://ice.jibeapply.com/jobs/14055?icims=1) | Quantitative Financial Analytics Intern | Atlanta, GA | 2026-10-23 | 64 |
+| [Intercontinental Exchange](https://ice.jibeapply.com/jobs/14053?icims=1) | Quantitative Engineer Intern | Atlanta, GA | 2026-10-23 | 65 |
+| [Intercontinental Exchange](https://ice.jibeapply.com/jobs/14055?icims=1) | Quantitative Financial Analytics Intern | Atlanta, GA | 2026-10-23 | 65 |
 | [Amazon](https://amazon.jobs/en/jobs/10564110/phd-economics-intern-structural-io-summer-2027) | Economics Intern - Structural IO | Seattle, WA, Arlington County, Arlington, VA, NYC, Bellevue, WA | 2026-10-23 | 65 |
 | [Amazon](https://amazon.jobs/en/jobs/10564111/phd-economics-intern-reduced-form-causal-inference-summer-2027) | PhD Economics Intern - Reduced Form Causal Inference | Seattle, WA, Arlington County, Arlington, VA, NYC, Bellevue, WA | 2026-10-23 | 65 |
 | [Constellation Energy](https://jobs.constellationenergy.com/jobs/140355?icims=1&lang=en-us) | Structuring & Portfolio Management Intern | San Diego, CA | 2026-10-22 | 66 |
