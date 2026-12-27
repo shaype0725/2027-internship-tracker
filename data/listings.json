@@ -1,6 +1,51 @@
 [
   {
     "source": "Simplify",
+    "category": "Quant",
+    "company_name": "Dare",
+    "id": "f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
+    "title": "Trading Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798383986,
+    "date_posted": 1796827121,
+    "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+    "locations": [
+      "London, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/DareGlobal",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798376881,
+    "url": "https://go.vansh.nyc/2ba",
+    "locations": [
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "ENGIE",
+    "title": "Application Development Intern, Grid Scale Renewables GIS",
+    "source": "vanshb03",
+    "id": "c79d0eb2-112f-4c7d-aac6-8cc0e2007a62",
+    "date_posted": 1798280206,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "Product",
     "company_name": "CLEAR",
     "id": "878e8e77-b9e5-4039-b2ed-2dca827acb78",
@@ -203,7 +248,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -230,7 +277,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -257,7 +306,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -305249,7 +305300,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -433855,6 +433906,32 @@
   {
     "source": "Simplify",
     "category": "AI/ML/Data",
+    "company_name": "Inizio",
+    "id": "90bed3b5-328b-429e-a975-7d88480c2246",
+    "title": "Data and Analytics Intern",
+    "active": false,
+    "terms": [
+      "Fall 2026"
+    ],
+    "date_updated": 1785834721,
+    "date_posted": 1785834705,
+    "url": "https://job-boards.greenhouse.io/inizio/jobs/8066854",
+    "locations": [
+      "Manchester, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/Inizio",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
     "company_name": "TikTok",
     "id": "f51e897f-3776-452b-9c35-46c88e0185ae",
     "title": "Machine Learning Engineer Intern - Data Search Local Service",
@@ -526354,84 +526431,6 @@
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Inizio",
-    "id": "68aa4029-d995-4953-852c-bee307741639",
-    "title": "Data and Analytics Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777645261,
-    "date_posted": 1777645103,
-    "url": "https://job-boards.greenhouse.io/inizio/jobs/7874161",
-    "locations": [
-      "Manchester, UK"
-    ],
-    "company_url": "https://simplify.jobs/c/Inizio",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Quant",
-    "company_name": "Fifth Third Bank",
-    "id": "faabaf0b-2bd6-4085-a57c-bf1a382ffa01",
-    "title": "Sales and Trading Intern - Sales and Trading",
-    "active": false,
-    "terms": [
-      "Summer 2027"
-    ],
-    "date_updated": 1777644656,
-    "date_posted": 1777644360,
-    "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Summer-2027-Intern---Sales-and-Trading_R67914",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "company_url": "https://simplify.jobs/c/Fifth-Third-Bank",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Welocalize",
-    "id": "f888ed06-3182-4e4f-94b4-7763ee515470",
-    "title": "Data Science Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777644361,
-    "date_posted": 1777644253,
-    "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/US-remote/Data-Science-Intern_R0007663",
-    "locations": [
-      "Remote in USA"
-    ],
-    "company_url": "https://simplify.jobs/c/Welocalize",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
     "_sources": [
       "simplify-2026"
     ]
