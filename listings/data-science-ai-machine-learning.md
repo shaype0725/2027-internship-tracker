@@ -13,6 +13,9 @@
 | [Cologix](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) | Business Intelligence & Data Analytics Intern | Ashburn, VA, Columbus, OH, Denver, CO | Summer 2027 | 2026-12-29 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Institute of Foundation Models](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply) | AI Research Intern - Product | Sunnyvale, CA | N/A | 2026-12-29 | 0 | simplify-2026 |
 | [Bitdeer](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) | Research Engineer Model Efficiency Intern | Austin, TX, Singapore | N/A | 2026-12-29 | 0 | simplify-2026 |
+| [OMERS](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) | Investment Data Operations Analyst Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
+| [OMERS](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) | Data Analyst Intern - Capital Market Finance | Toronto, ON, Canada | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
+| [OMERS](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) | Data Engineering Student Intern - Analytics & AI, 8 Months | Toronto, ON, Canada | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
 | [Boston Children's Hospital](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) | AI + Healthcare Intern - COACH College Program | Boston, MA | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Boston Children's Hospital](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Boston Children's Hospital](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) | Clinical Informatics Intern | Boston, MA | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
@@ -40,7 +43,6 @@
 | [Keurig Dr Pepper](https://kdrp.eightfold.ai/careers/job/1305714951840) | Quality Data Analytics Co-op - Quality Data Analytics, Research & Development | Frisco, TX | Fall 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Keurig Dr Pepper](https://kdrp.eightfold.ai/careers/job/1305714951841) | Quality Data Analytics Intern - Quality Data Analytics, Research & Development | Frisco, TX | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Gallo](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) | Geospatial Data Science Intern | Modesto, CA | Summer 2027 | 2026-12-28 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Port Authority NY NJ](https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false) | Revenue & Recovery Intern | NYC | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Port Authority NY NJ](https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false) | Technology & Data Analytics Intern | NYC | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [MaRS Discovery District](https://marsdd.bamboohr.com/careers/141/) | Content Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [MTSI](https://mtsi-va.eightfold.ai/careers/job/1133916569076) | Modeling & Simulation Analysis Intern | St. Louis, MO | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
@@ -246,7 +248,6 @@
 | [Tenet Healthcare](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291) | Data Engineer Intern | Dallas, TX | Summer 2027 | 2026-12-25 | 4 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Mapei](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) | Analytics Specialist Intern | Deerfield Beach, FL | Summer 2027 | 2026-12-25 | 4 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [First Solar](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166) | Product Strategy & AI Intern | Perrysburg, OH | Spring 2027 | 2026-12-25 | 4 | simplify-2026 |
-| [First Solar](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161) | Data Science Intern - Device Characterization | Perrysburg, OH | Spring 2027 | 2026-12-25 | 4 | simplify-2026 |
 | [Autodesk](https://autodesk.eightfold.ai/careers/job/1443154034919) | Researcher Intern | NYC | Summer 2027 | 2026-12-25 | 4 | simplify-2026 |
 | [Autodesk](https://autodesk.eightfold.ai/careers/job/1443153850250) | PhD Research Intern - AI Research | SF | Summer 2027 | 2026-12-25 | 4 | simplify-2026 |
 | [ITC Holdings](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223) | GIS Intern | Novi, MI | N/A | 2026-12-25 | 4 | simplify-2026 |
@@ -1669,7 +1670,6 @@
 | [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003) | AI/ML PhD Intern | NYC | Summer 2027 | 2026-10-07 | 83 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8257801) | Research Intern - Perception Foundation Models | Mountain View, CA | Summer 2027 | 2026-10-07 | 83 | simplify-2026 |
 | [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003) | AI/ML PhD Intern | SF | Summer 2027 | 2026-10-07 | 83 | simplify-2026 |
-| [Lansing Board of Water & Light](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506) | Geographical Information System Intern | Lansing, MI | Summer 2027 | 2026-10-07 | 83 | simplify-2026 |
 | [Axos Bank](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Software-Development-Intern_JR5647) | Software Development Intern | San Diego, CA | Summer 2026 | 2026-10-07 | 83 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Axos Bank](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer-Intern_JR5658) | AI Engineer Intern | San Diego, CA | Summer 2026 | 2026-10-07 | 83 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252-1) | Tableau Research Intern | Palo Alto, CA, Seattle, WA | Summer 2027 | 2026-10-07 | 83 | simplify-2026 |

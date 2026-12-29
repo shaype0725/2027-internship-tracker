@@ -1,15 +1,17 @@
-# Hardware Engineering (972)
+# Hardware Engineering (974)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Woven](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) | Software Engineer Intern - Embedded | Palo Alto, CA, Ann Arbor, MI | N/A | 2026-12-29 | 0 | simplify-2026 |
 | [Redwire](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) | Software Engineer Intern | Centennial, CO | Summer 2027 | 2026-12-29 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [BAE Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469) | Software Engineer 2 Intern | Wayne, NJ | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
 | [BAE Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) | Technical Intern 2 | United States | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
 | [BAE Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) | Technical Intern 1 | Cedar Rapids, IA | Winter 2027 | 2026-12-29 | 0 | simplify-2026 |
 | [BAE Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594) | Technical Intern 1 | Endicott, NY | N/A | 2026-12-29 | 0 | simplify-2026 |
 | [General Atomics](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) | Undergraduate Intern - Technical | Fredericksburg, VA | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
+| [GlobalFoundries](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
 | [Murata Americas](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) | Analog Design Intern | San Diego, CA | Spring 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [Murata Americas](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) | RFIC Design Intern | San Diego, CA | Fall 2026 | 2026-12-28 | 1 | simplify-2026 |
 | [Murata Americas](https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors) | Analog Mixed-Signal ASIC Automation/Characterization Intern | Austin, TX | Spring 2027 | 2026-12-28 | 1 | simplify-2026 |
