@@ -4,7 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
-| [Sharp Electronics](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) | AI & Automation Intern | Montvale, NJ | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
+| [Sharp Electronics](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) | AI & Automation Intern | Montvale, NJ | Summer 2027 | 2026-12-29 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [RidgeTech Automation](https://ridgetech.bamboohr.com/careers/112/) | Integrated Software Co-op | Cambridge, ON, Canada | Spring 2027 | 2026-12-29 | 0 | simplify-2026 |
 | [Co-operators](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) | Systems Developer Intern - Digital Technology | Guelph, ON, Canada | N/A | 2026-12-29 | 0 | simplify-2026 |
 | [Woven](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) | Software Engineer Intern - Tooling | Ann Arbor, MI | N/A | 2026-12-29 | 0 | simplify-2026 |
