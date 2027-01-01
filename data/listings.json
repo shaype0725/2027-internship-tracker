@@ -1,5 +1,26 @@
 [
   {
+    "date_updated": 1798821315,
+    "url": "https://go.vansh.nyc/2e5",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "NVIDIA",
+    "title": "Technical Program Management Intern",
+    "source": "vanshb03",
+    "id": "c27c3d85-32e9-44c2-9078-1814fe956c9f",
+    "date_posted": 1798761600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1798810620,
     "url": "https://go.vansh.nyc/2e4",
     "locations": [
@@ -18280,7 +18301,7 @@
     "company_name": "Panduit",
     "id": "70b0d747-d73e-4cb4-a3b2-14d2b1ba0cce",
     "title": "Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -64245,7 +64266,7 @@
     "company_name": "Western Governors University",
     "id": "d6f761fd-f4af-47c9-b9aa-8492a11dd742",
     "title": "Software Product Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -315896,7 +315917,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],

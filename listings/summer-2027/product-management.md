@@ -1,4 +1,4 @@
-# Summer 2027 — Product (199)
+# Summer 2027 — Product (198)
 
 Auto-generated. Do not hand-edit.
 
@@ -24,12 +24,12 @@ Auto-generated. Do not hand-edit.
 | [BetaNXT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | Product Management Intern | NYC | 2026-12-25 | 6 |
 | [Stellantis](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) | Brands Student Program Intern - Jeep | Auburn Hills, MI, Remote in USA | 2026-12-25 | 6 |
 | [Stellantis](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200) | North America Planning Student Program Intern - Feature Planning | Auburn Hills, MI, Remote in USA | 2026-12-25 | 6 |
-| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | 2026-12-25 | 6 |
-| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) | Product Manager Intern | Austin, TX, San Jose, CA, Durham, NC, Lowell, MA | 2026-12-25 | 6 |
-| [iA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Product Management Intern | Binghamton, NY | 2026-12-25 | 6 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | 2026-12-25 | 7 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) | Product Manager Intern | Austin, TX, San Jose, CA, Durham, NC, Lowell, MA | 2026-12-25 | 7 |
+| [iA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Product Management Intern | Binghamton, NY | 2026-12-25 | 7 |
 | [Amazon](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Technical Product Manager Intern | Vancouver, BC, Canada | 2026-12-24 | 7 |
 | [Consumers Credit Union](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Product Management Intern | Lake Forest, IL | 2026-12-24 | 8 |
-| [INNIO](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Product Management Intern | Waukesha, WI | 2026-12-23 | 8 |
+| [INNIO](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Product Management Intern | Waukesha, WI | 2026-12-23 | 9 |
 | [Adobe](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | GTM AI Product Management Intern | San Jose, CA | 2026-12-23 | 9 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | 2026-12-21 | 10 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Product Development Intern | Needham, MA | 2026-12-21 | 11 |
@@ -68,7 +68,6 @@ Auto-generated. Do not hand-edit.
 | [TE Connectivity](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Product Management Intern | Middletown, PA | 2026-12-03 | 28 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) | Product & Marketing Intern | Boston, MA, Nashville, TN | 2026-12-03 | 28 |
 | [WoodmenLife](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) | Product Owner Intern | Omaha, NE | 2026-12-03 | 29 |
-| [Panduit](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Product Management Intern | Tinley Park, IL | 2026-12-03 | 29 |
 | [Staples](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) | Print & Marketing Services Intern | Framingham, MA | 2026-12-02 | 29 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) | MBA Marketing Intern | San Diego, CA | 2026-12-02 | 30 |
 | [Podium](https://job-boards.greenhouse.io/podium81/jobs/8395930) | Product Intern | Lehi, UT | 2026-12-01 | 30 |
@@ -103,8 +102,8 @@ Auto-generated. Do not hand-edit.
 | [NetApp](https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors) | Product Manager Intern | Morrisville, NC, San Jose, CA | 2026-11-13 | 48 |
 | [Entegris](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844) | Associate Product Manager Intern | Chaska, MN | 2026-11-13 | 49 |
 | [Entegris](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838) | Product Management Intern | Colorado Springs, CO | 2026-11-12 | 50 |
-| [APEX Analytix](https://ats.rippling.com/apexanalytix-careers/jobs/116e13fe-7202-45ba-a119-a81af4fcb4b9) | Product Management Intern | Greensboro, NC | 2026-11-11 | 50 |
-| [Legrand](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1837) | Product Management Intern | Syracuse, NY | 2026-11-10 | 51 |
+| [APEX Analytix](https://ats.rippling.com/apexanalytix-careers/jobs/116e13fe-7202-45ba-a119-a81af4fcb4b9) | Product Management Intern | Greensboro, NC | 2026-11-11 | 51 |
+| [Legrand](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1837) | Product Management Intern | Syracuse, NY | 2026-11-10 | 52 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) | Product Management Space Compute MBA Intern | Canada, Santa Clara, CA, United States | 2026-11-09 | 53 |
 | [Badger Meter](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Product-Management-Intern_4676) | Product Management Intern | Milwaukee, WI | 2026-11-09 | 53 |
 | [TikTok](https://lifeattiktok.com/search/7696000178264361269) | GEO Content Product Manager Intern | San Jose, CA | 2026-11-07 | 55 |
@@ -116,13 +115,13 @@ Auto-generated. Do not hand-edit.
 | [Vizient](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R) | Product Operations Intern | Irving, TX | 2026-11-05 | 57 |
 | [ParetoHealth](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Product Manager Intern | Philadelphia, PA | 2026-11-02 | 60 |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true) | Product Management Intern | Menlo Park, CA | 2026-10-30 | 63 |
-| [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8328914) | Product Manager Intern | London, UK | 2026-10-29 | 63 |
-| [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8274790) | Product Manager Intern | Austin, TX | 2026-10-29 | 63 |
-| [Hive Financial Systems](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) | Product & Program Management Intern | Atlanta, GA | 2026-10-26 | 66 |
+| [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8328914) | Product Manager Intern | London, UK | 2026-10-29 | 64 |
+| [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8274790) | Product Manager Intern | Austin, TX | 2026-10-29 | 64 |
+| [Hive Financial Systems](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) | Product & Program Management Intern | Atlanta, GA | 2026-10-26 | 67 |
 | [Intercontinental Exchange](https://ice.jibeapply.com/jobs/14065?icims=1) | Product Management Intern | Atlanta, GA | 2026-10-23 | 69 |
 | [Amazon](https://amazon.jobs/en/jobs/10509639/product-manager-technical-pmt-intern-summer-2027) | Technical Product Manager Intern | Seattle, WA, Arlington County, Arlington, VA | 2026-10-23 | 70 |
 | [Amazon](https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship) | Product Manager Intern - ALA | Seattle, WA | 2026-10-23 | 70 |
-| [OneEthos](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) | Product Management Intern | Remote in USA | 2026-10-21 | 71 |
+| [OneEthos](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) | Product Management Intern | Remote in USA | 2026-10-21 | 72 |
 | [GoFundMe](https://job-boards.greenhouse.io/gofundme/jobs/8304644) | MBA Product Management Intern | SF | 2026-10-21 | 72 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962) | Product Management MBA Intern - Gaming, Content Creation, And PC AI | Canada, Santa Clara, CA, United States | 2026-10-21 | 72 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707) | Product Manager MBA Intern - Enterprise AI | Santa Clara, CA | 2026-10-19 | 74 |
